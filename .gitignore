@@ -56,5 +56,12 @@ desktop.ini
 *.swo
 *~
 
+# Markdown
+AGENTS.md
+FLOW.md
+
 # docx & .xlsx
 PRD_JalanYuuu.docx
+
+# Directory/Repo
+/Test

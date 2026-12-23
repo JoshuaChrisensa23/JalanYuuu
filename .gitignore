@@ -1,0 +1,60 @@
+# Environment & Local Docs
+.env
+.env.*
+*.env
+!.env.example
+!**/.env.example
+AGENT.md
+
+# Go (BE-JalanYuu & Microservices)
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.*
+
+# Node.js / Next.js (fe-jalanyuu)
+node_modules/
+.next/
+out/
+dist/
+build/
+.turbo/
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python (Ingestor Scripts)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Logs, Temp & DB Dumps
+*.log
+*.bak
+*.dump
+tmp/
+temp/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# docx & .xlsx
+PRD_JalanYuuu.docx

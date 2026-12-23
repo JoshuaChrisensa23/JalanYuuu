@@ -1,0 +1,149 @@
+{
+  "description": "Daftar akun uji JalanYuuu untuk setiap Level (1-5) dan setiap Role (Guest, User, Owner, Admin)",
+  "guest": {
+    "role": "guest",
+    "label": "Guest (Tamu)",
+    "email": null,
+    "password": null,
+    "access": [
+      "Live Time Maps",
+      "Pencarian Terupdate",
+      "Top 5 Rating",
+      "Detail & Gallery Wisata",
+      "Estimasi Lokasi & Kondisi"
+    ],
+    "restricted": ["Simpan Destinasi", "Tulis Ulasan", "Catat Perjalanan", "Klaim Owner"]
+  },
+  "accounts": [
+    {
+      "id": "acc-lv1-newbee",
+      "name": "Adi NewBee",
+      "email": "newbee@jalanyuuu.id",
+      "password": "Password123!",
+      "role": "user",
+      "level": 1,
+      "level_name": "NewBee",
+      "metrics": {
+        "saved_count": 12,
+        "review_count": 0,
+        "trips_15km_count": 0,
+        "trips_40km_count": 0
+      },
+      "preferences": ["alam", "kuliner"],
+      "expected_capabilities": ["Peta", "Simpan Destinasi", "Rekomendasi Dasar"]
+    },
+    {
+      "id": "acc-lv2-looker",
+      "name": "Bela Looker",
+      "email": "looker@jalanyuuu.id",
+      "password": "Password123!",
+      "role": "user",
+      "level": 2,
+      "level_name": "Looker",
+      "metrics": {
+        "saved_count": 45,
+        "review_count": 0,
+        "trips_15km_count": 0,
+        "trips_40km_count": 0
+      },
+      "preferences": ["kuliner", "spot-foto"],
+      "expected_capabilities": ["Semua fitur NewBee", "Folder Pilihan Simpanan"]
+    },
+    {
+      "id": "acc-lv3-reviewer",
+      "name": "Citra Reviewer",
+      "email": "reviewer@jalanyuuu.id",
+      "password": "Password123!",
+      "role": "user",
+      "level": 3,
+      "level_name": "Reviewer",
+      "metrics": {
+        "saved_count": 20,
+        "review_count": 30,
+        "trips_15km_count": 2,
+        "trips_40km_count": 0
+      },
+      "preferences": ["budaya", "kuliner"],
+      "expected_capabilities": ["Lencana Reviewer", "Prioritas Foto di Gallery Wisata", "Bobot Ulasan Tinggi"]
+    },
+    {
+      "id": "acc-lv4-guider",
+      "name": "Dani Guider",
+      "email": "guider@jalanyuuu.id",
+      "password": "Password123!",
+      "role": "user",
+      "level": 4,
+      "level_name": "Guider",
+      "metrics": {
+        "saved_count": 30,
+        "review_count": 15,
+        "trips_15km_count": 21,
+        "trips_40km_count": 4
+      },
+      "preferences": ["alam", "keluarga"],
+      "expected_capabilities": ["Lencana Guider", "Buat Rute Publik", "Tandai Kondisi Lapangan Terkini"]
+    },
+    {
+      "id": "acc-lv5-traveler",
+      "name": "Eka Traveler",
+      "email": "traveler@jalanyuuu.id",
+      "password": "Password123!",
+      "role": "user",
+      "level": 5,
+      "level_name": "Traveler",
+      "metrics": {
+        "saved_count": 60,
+        "review_count": 50,
+        "trips_15km_count": 25,
+        "trips_40km_count": 15
+      },
+      "preferences": ["alam", "spot-foto", "budaya"],
+      "expected_capabilities": ["Lencana Traveler", "Pengaruh Tertinggi Top 5/Top 10", "Akses Awal Fitur Baru"]
+    },
+    {
+      "id": "acc-role-owner",
+      "name": "Fajar Owner Destinasi",
+      "email": "owner@jalanyuuu.id",
+      "password": "Password123!",
+      "role": "owner",
+      "level": 3,
+      "level_name": "Reviewer",
+      "owned_destination_ids": [1],
+      "metrics": {
+        "saved_count": 10,
+        "review_count": 32,
+        "trips_15km_count": 5,
+        "trips_40km_count": 1
+      },
+      "preferences": ["alam"],
+      "expected_capabilities": [
+        "Tambah Destinasi Milik Sendiri",
+        "Update Jam Buka & Kondisi Terkini",
+        "Upload Foto Resmi Gallery Wisata",
+        "Balas Ulasan Destinasi Milik Sendiri"
+      ]
+    },
+    {
+      "id": "acc-role-admin",
+      "name": "Admin JalanYuuu",
+      "email": "admin@jalanyuu.id",
+      "password": "AdminJalanYuu!2026",
+      "role": "admin",
+      "level": 5,
+      "level_name": "Traveler",
+      "metrics": {
+        "saved_count": 0,
+        "review_count": 0,
+        "trips_15km_count": 0,
+        "trips_40km_count": 0
+      },
+      "preferences": ["alam", "kuliner", "budaya", "keluarga", "spot-foto"],
+      "expected_capabilities": [
+        "Verifikasi Bukti Kepemilikan Owner",
+        "Moderasi Destinasi Baru",
+        "Moderasi Laporan Ulasan/Foto",
+        "Kelola Kategori & Ikon Lokasi"
+      ]
+    }
+  ]
+}

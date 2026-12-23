@@ -1,0 +1,1790 @@
+[
+  {
+    "name": "Kawah Putih Ciwidey",
+    "category_slug": "alam",
+    "subcategory": "Kawah Vulkanik",
+    "description": "Danau kawah vulkanik dengan air berwarna putih kehijauan yang dikelilingi hutan pegunungan sejuk dan kabut tipis di kaki Gunung Patuha.",
+    "address": "Jl. Raya Ciwidey - Patengan KM 11, Rancabali",
+    "city": "Bandung",
+    "province": "Jawa Barat",
+    "latitude": -7.1662,
+    "longitude": 107.4021,
+    "ticket_price": "Rp 31.000 - Rp 81.000",
+    "operational_hours": "07:30 - 16:30 WIB",
+    "is_open": true,
+    "current_condition": "Cuaca cerah berawan, suhu 18°C, jalur ontang-anting lancar.",
+    "avg_rating": 4.8,
+    "review_count": 1420,
+    "phone": "+62 22 5928588",
+    "website": "https://kawahputihciwidey.co.id",
+    "google_maps_url": "https://maps.google.com/?q=-7.1662,107.4021",
+    "price_level": 2,
+    "facilities": ["Parkir Luas", "Shuttle Ontang-Anting", "Toilet", "Mushola", "Pusat Oleh-oleh"],
+    "tags": ["alam", "gunung", "kawah", "bandung", "ciwidey"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1588668214407-6ea9a6d8c272?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Pemandangan danau kawah vulkanik Kawah Putih di pagi hari",
+        "is_official": true
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Lanskap pegunungan berkabut di sekitar Ciwidey",
+        "is_official": false
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Pemandangan kawahnya luar biasa indah, udara dingin dan sangat bersih."},
+      {"rating": 5, "comment": "Wajib datang pagi agar tidak terlalu berkabut dan antrean shuttle masih sepi."}
+    ]
+  },
+  {
+    "name": "Gunung Bromo (TNBTS)",
+    "category_slug": "alam",
+    "subcategory": "Gunung Berapi & Savana",
+    "description": "Ikon wisata alam Jawa Timur di kawasan Taman Nasional Bromo Tengger Semeru yang terkenal dengan lautan pasir, kawah aktif, dan panorama sunrise dari Penanjakan.",
+    "address": "Kawasan Taman Nasional Bromo Tengger Semeru, Cemoro Lawang",
+    "city": "Probolinggo",
+    "province": "Jawa Timur",
+    "latitude": -7.9425,
+    "longitude": 112.953,
+    "ticket_price": "Rp 29.000 - Rp 34.000 (WNI)",
+    "operational_hours": "00:00 - 23:59 WIB (24 Jam)",
+    "is_open": true,
+    "current_condition": "Akses lautan pasir dan Bukit Penanjakan dibuka normal, suhu dini hari 8°C.",
+    "avg_rating": 4.9,
+    "review_count": 3250,
+    "phone": "+62 341 491828",
+    "website": "https://bookingbromo.bromotenggersemeru.org",
+    "google_maps_url": "https://maps.google.com/?q=-7.9425,112.9530",
+    "price_level": 2,
+    "facilities": ["Sewa Jeep 4x4", "Penunggang Kuda", "Warung Lokal", "Pos Kesehatan"],
+    "tags": ["gunung", "sunrise", "savana", "bromo", "jawa-timur"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1589309736404-2e142a2acdf5?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Panorama matahari terbit di kaldera Gunung Bromo",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Sunrise dari Penanjakan benar-benar magis, tidak pernah mengecewakan."}
+    ]
+  },
+  {
+    "name": "Danau Toba Parapat",
+    "category_slug": "alam",
+    "subcategory": "Danau Vulkanik",
+    "description": "Danau vulkanik terbesar di Indonesia dan Asia Tenggara dengan Pulau Samosir di tengahnya, dikelilingi perbukitan hijau dan budaya Batak yang autentik.",
+    "address": "Jl. Sisingamangaraja, Parapat, Girsang Sipangan Bolon",
+    "city": "Simalungun",
+    "province": "Sumatera Utara",
+    "latitude": 2.6625,
+    "longitude": 98.9369,
+    "ticket_price": "Gratis (Area Publik)",
+    "operational_hours": "00:00 - 23:59 WIB (24 Jam)",
+    "is_open": true,
+    "current_condition": "Perairan tenang, kapal penyeberangan ke Pulau Samosir beroperasi sesuai jadwal.",
+    "avg_rating": 4.8,
+    "review_count": 2180,
+    "phone": "",
+    "website": "https://www.indonesia.travel",
+    "google_maps_url": "https://maps.google.com/?q=2.6625,98.9369",
+    "price_level": 1,
+    "facilities": ["Dermaga Feri", "Area Kuliner Tepi Danau", "Parkir", "Penginapan"],
+    "tags": ["danau", "toba", "sumatera-utara", "samosir"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Panorama Danau Toba yang tenang dikelilingi perbukitan hijau",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Udaranya sejuk dan pemandangan danau sangat memukau."}
+    ]
+  },
+  {
+    "name": "Taman Nasional Komodo",
+    "category_slug": "alam",
+    "subcategory": "Taman Nasional & Pulau",
+    "description": "Situs Warisan Dunia UNESCO yang menjadi habitat asli komodo, dilengkapi lanskap ikonik Pulau Padar, Pink Beach, dan perairan menyelam kelas dunia.",
+    "address": "Kecamatan Komodo, Labuan Bajo",
+    "city": "Labuan Bajo",
+    "province": "Nusa Tenggara Timur",
+    "latitude": -8.5278,
+    "longitude": 119.4833,
+    "ticket_price": "Rp 50.000 - Rp 75.000 (WNI)",
+    "operational_hours": "07:00 - 17:00 WITA",
+    "is_open": true,
+    "current_condition": "Cuaca cerah, kondisi gelombang laut aman untuk pelayaran phinisi dan speedboat.",
+    "avg_rating": 4.9,
+    "review_count": 1950,
+    "phone": "+62 385 41004",
+    "website": "https://www.komodopark.com",
+    "google_maps_url": "https://maps.google.com/?q=-8.5278,119.4833",
+    "price_level": 3,
+    "facilities": ["Pos Ranger", "Dermaga Wisata", "Pusat Informasi", "Jalur Trekking"],
+    "tags": ["komodo", "labuan-bajo", "ntt", "diving", "pulau-padar"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Gugusan pulau dan perairan jernih di Taman Nasional Komodo",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Mendaki Pulau Padar dan melihat komodo langsung adalah pengalaman terbaik."}
+    ]
+  },
+  {
+    "name": "Kepulauan Wayag Raja Ampat",
+    "category_slug": "alam",
+    "subcategory": "Bahari & Gugusan Karst",
+    "description": "Gugusan pulau karst ikonik di Raja Ampat dengan laguna biru toska, terumbu karang terkaya di dunia, dan puncak pandang Pindito.",
+    "address": "Distrik Waigeo Barat Kepulauan, Raja Ampat",
+    "city": "Raja Ampat",
+    "province": "Papua Barat Daya",
+    "latitude": 0.1686,
+    "longitude": 130.0361,
+    "ticket_price": "Rp 300.000 (PIN Konservasi WNI)",
+    "operational_hours": "06:00 - 17:00 WIT",
+    "is_open": true,
+    "current_condition": "Visibilitas laut sangat jernih untuk snorkeling dan diving.",
+    "avg_rating": 5.0,
+    "review_count": 860,
+    "phone": "",
+    "website": "https://www.rajaampatmarinepark.com",
+    "google_maps_url": "https://maps.google.com/?q=0.1686,130.0361",
+    "price_level": 4,
+    "facilities": ["Pos Konservasi", "Spot Snorkeling", "Dermaga Kayu"],
+    "tags": ["raja-ampat", "papua", "karst", "diving", "bahari"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1516690561799-46d8f74f9abf?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Gugusan pulau karst ikonik di perairan Raja Ampat",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Surga bahari Indonesia, air lautnya sebening kaca."}
+    ]
+  },
+  {
+    "name": "Pantai Kelingking Nusa Penida",
+    "category_slug": "alam",
+    "subcategory": "Pantai & Tebing",
+    "description": "Tebing kapur megah berbentuk menyerupai T-Rex yang menjorok ke Samudra Hindia dengan pantai pasir putih tersembunyi di bawahnya.",
+    "address": "Desa Bunga Mekar, Nusa Penida",
+    "city": "Klungkung",
+    "province": "Bali",
+    "latitude": -8.7512,
+    "longitude": 115.4741,
+    "ticket_price": "Rp 10.000 - Rp 25.000",
+    "operational_hours": "06:00 - 18:30 WITA",
+    "is_open": true,
+    "current_condition": "Cuaca cerah, angin pantai sedang, area pandang atas aman.",
+    "avg_rating": 4.8,
+    "review_count": 2640,
+    "phone": "",
+    "website": "",
+    "google_maps_url": "https://maps.google.com/?q=-8.7512,115.4741",
+    "price_level": 1,
+    "facilities": ["Parkir", "Warung Makan", "Gardu Pandang", "Toilet"],
+    "tags": ["pantai", "bali", "nusa-penida", "tebing"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Pemandangan tebing Kelingking Beach Nusa Penida",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Pemandangan dari atas tebing sangat spektakuler."}
+    ]
+  },
+  {
+    "name": "Air Terjun Tumpak Sewu",
+    "category_slug": "alam",
+    "subcategory": "Air Terjun",
+    "description": "Air terjun bertipe tirai setinggi sekitar 120 meter yang membentuk setengah lingkaran megah dengan latar belakang Gunung Semeru.",
+    "address": "Jl. Raya Sidomulyo, Pronojiwo",
+    "city": "Lumajang",
+    "province": "Jawa Timur",
+    "latitude": -8.2302,
+    "longitude": 112.9173,
+    "ticket_price": "Rp 20.000 - Rp 50.000",
+    "operational_hours": "07:00 - 15:00 WIB",
+    "is_open": true,
+    "current_condition": "Debit air deras, jalur turun ke dasar lembah disarankan memakai sepatu anti-slip.",
+    "avg_rating": 4.9,
+    "review_count": 1730,
+    "phone": "",
+    "website": "",
+    "google_maps_url": "https://maps.google.com/?q=-8.2302,112.9173",
+    "price_level": 1,
+    "facilities": ["Gardu Pandang Panorama", "Pemandu Lokal", "Warung", "Parkir"],
+    "tags": ["air-terjun", "lumajang", "malang", "jawa-timur"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1577717903315-1691ae25ab3f?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Tirai air terjun Tumpak Sewu di kaki Semeru",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Air terjun terindah di Pulau Jawa, panorama dari atas maupun dasar luar biasa."}
+    ]
+  },
+  {
+    "name": "Kawah Ijen Banyuwangi",
+    "category_slug": "alam",
+    "subcategory": "Kawah & Blue Fire",
+    "description": "Danau kawah asam berwarna biru toska terbesar di dunia yang terkenal dengan fenomena api biru (blue fire) pada dini hari.",
+    "address": "Cagar Alam Taman Wisata Ijen, Licin",
+    "city": "Banyuwangi",
+    "province": "Jawa Timur",
+    "latitude": -8.0583,
+    "longitude": 114.2422,
+    "ticket_price": "Rp 20.000 - Rp 30.000 (WNI)",
+    "operational_hours": "02:00 - 12:00 WIB",
+    "is_open": true,
+    "current_condition": "Pendakian dini hari dibuka normal, wajib membawa masker gas/debu dan jaket tebal.",
+    "avg_rating": 4.8,
+    "review_count": 1540,
+    "phone": "",
+    "website": "https://tiket.bbksdajatim.org",
+    "google_maps_url": "https://maps.google.com/?q=-8.0583,114.2422",
+    "price_level": 2,
+    "facilities": ["Pos Paltuding", "Penyewaan Masker & Headlamp", "Mushola", "Warung"],
+    "tags": ["ijen", "banyuwangi", "blue-fire", "kawah"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1588668214407-6ea9a6d8c272?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Danau Kawah Ijen berwarna toska saat pagi hari",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Pendakian menantang namun terbayar lunas saat melihat blue fire dan matahari terbit."}
+    ]
+  },
+  {
+    "name": "Pantai Tanjung Aan & Bukit Merese",
+    "category_slug": "alam",
+    "subcategory": "Pantai & Bukit",
+    "description": "Teluk berpasir putih sehalus merica di Mandalika dengan Bukit Merese yang menjadi spot terbaik menikmati matahari terbenam.",
+    "address": "Kawasan Ekonomi Khusus Mandalika, Pujut",
+    "city": "Lombok Tengah",
+    "province": "Nusa Tenggara Barat",
+    "latitude": -8.9096,
+    "longitude": 116.3228,
+    "ticket_price": "Rp 10.000 (Parkir)",
+    "operational_hours": "06:00 - 19:00 WITA",
+    "is_open": true,
+    "current_condition": "Ombak tenang untuk berenang, jalur naik Bukit Merese kering dan nyaman.",
+    "avg_rating": 4.8,
+    "review_count": 1190,
+    "phone": "",
+    "website": "",
+    "google_maps_url": "https://maps.google.com/?q=-8.9096,116.3228",
+    "price_level": 1,
+    "facilities": ["Parkir", "Ayunan Pantai", "Warung Kelapa Muda", "Toilet"],
+    "tags": ["lombok", "mandalika", "pantai", "sunset"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Garis pantai pasir putih Tanjung Aan Lombok",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Pasir pantainya unik dan sunset dari Bukit Merese sangat cantik."}
+    ]
+  },
+  {
+    "name": "Café D'Pakar Bandung",
+    "category_slug": "cafe",
+    "subcategory": "Nature Cafe",
+    "description": "Kafe bernuansa alam di perbukitan Dago Pakar yang menghadap langsung ke lembah hutan pinus Taman Hutan Raya Juanda dengan udara sejuk.",
+    "address": "Jl. Dago Pakar Utara, Sekejolang, Cimenyan",
+    "city": "Bandung",
+    "province": "Jawa Barat",
+    "latitude": -6.8548,
+    "longitude": 107.6383,
+    "ticket_price": "Rp 25.000 - Rp 85.000",
+    "operational_hours": "09:00 - 21:00 WIB",
+    "is_open": true,
+    "current_condition": "Area teras lembah tersedia, cuaca sejuk 21°C.",
+    "avg_rating": 4.5,
+    "review_count": 1850,
+    "phone": "+62 851 0267 7787",
+    "website": "https://instagram.com/cafedpakar",
+    "google_maps_url": "https://maps.google.com/?q=-6.8548,107.6383",
+    "price_level": 2,
+    "facilities": ["Outdoor Forest View", "Wi-Fi", "Parkir", "Mushola", "Spot Foto"],
+    "tags": ["cafe", "dago", "bandung", "hutan-pinus", "kopi"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Suasana ngopi di alam terbuka Café D'Pakar",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Cocok untuk bersantai menikmati udara segar Dago sambil minum kopi hangat."}
+    ]
+  },
+  {
+    "name": "Filosofi Kopi Melawai",
+    "category_slug": "cafe",
+    "subcategory": "Specialty Coffee Shop",
+    "description": "Kedai kopi legendaris di kawasan Blok M Jakarta Selatan yang populer dengan racikan kopi Nusantara pilihan dan suasana urban hangat.",
+    "address": "Jl. Melawai VI No. 8, Kebayoran Baru",
+    "city": "Jakarta Selatan",
+    "province": "DKI Jakarta",
+    "latitude": -6.2446,
+    "longitude": 106.8007,
+    "ticket_price": "Rp 30.000 - Rp 75.000",
+    "operational_hours": "07:00 - 23:00 WIB",
+    "is_open": true,
+    "current_condition": "Meja indoor ber-AC dan area semi-outdoor tersedia.",
+    "avg_rating": 4.6,
+    "review_count": 2120,
+    "phone": "+62 21 73910051",
+    "website": "https://filosofikopi.id",
+    "google_maps_url": "https://maps.google.com/?q=-6.2446,106.8007",
+    "price_level": 2,
+    "facilities": ["Wi-Fi", "Stop Kontak", "Indoor & Outdoor", "Merchandise Corner"],
+    "tags": ["cafe", "kopi", "jakarta", "blok-m", "melawai"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Sajian kopi spesialti di Filosofi Kopi Melawai",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Kopi Perfecto dan Tiwus-nya konsisten enak, lokasi strategis dekat MRT Blok M."}
+    ]
+  },
+  {
+    "name": "Seniman Coffee Studio Ubud",
+    "category_slug": "cafe",
+    "subcategory": "Artisan Roastery Cafe",
+    "description": "Kafe dan roastery kopi artisanal di pusat Ubud yang menyajikan single-origin Indonesia dengan teknik seduh kreatif dan desain interior khas Bali.",
+    "address": "Jl. Sri Wedari No. 5, Banjar Taman Kelod, Ubud",
+    "city": "Gianyar",
+    "province": "Bali",
+    "latitude": -8.5048,
+    "longitude": 115.2636,
+    "ticket_price": "Rp 40.000 - Rp 120.000",
+    "operational_hours": "07:30 - 22:00 WITA",
+    "is_open": true,
+    "current_condition": "Buka normal, tersedia pilihan biji kopi roasting terbaru.",
+    "avg_rating": 4.7,
+    "review_count": 2450,
+    "phone": "+62 361 972085",
+    "website": "https://senimancoffee.com",
+    "google_maps_url": "https://maps.google.com/?q=-8.5048,115.2636",
+    "price_level": 2,
+    "facilities": ["Coffee Roastery", "Wi-Fi", "Brunch Menu", "Toko Biji Kopi"],
+    "tags": ["cafe", "ubud", "bali", "roastery", "specialty-coffee"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Racikan kopi artisan di Seniman Coffee Studio Ubud",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Salah satu coffee shop terbaik di Bali, presentasi kopi dan rasanya juara."}
+    ]
+  },
+  {
+    "name": "Warung Kopi Klotok Kaliurang",
+    "category_slug": "cafe",
+    "subcategory": "Kafe Tradisional Jawa",
+    "description": "Kedai kopi dan kuliner tradisional bernuansa rumah joglo klasik di kaki Gunung Merapi yang terkenal dengan kopi klotok, pisang goreng, dan pemandangan sawah.",
+    "address": "Jl. Kaliurang KM 16, Pakembinangun, Pakem",
+    "city": "Sleman",
+    "province": "DI Yogyakarta",
+    "latitude": -7.6695,
+    "longitude": 110.4211,
+    "ticket_price": "Rp 15.000 - Rp 50.000",
+    "operational_hours": "07:00 - 21:30 WIB",
+    "is_open": true,
+    "current_condition": "Antrean makan siang cukup ramai, area joglo sawah sejuk.",
+    "avg_rating": 4.7,
+    "review_count": 5800,
+    "phone": "",
+    "website": "",
+    "google_maps_url": "https://maps.google.com/?q=-7.6695,110.4211",
+    "price_level": 1,
+    "facilities": ["Area Sawah", "Parkir Luas", "Mushola", "Joglo Terbuka"],
+    "tags": ["cafe", "kopi-klotok", "jogja", "sleman", "tradisional"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Kopi tradisional dan camilan hangat di suasana pedesaan",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Pisang goreng dan kopi klotoknya wajib dicoba sambil melihat sawah."}
+    ]
+  },
+  {
+    "name": "Nara Park Bandung",
+    "category_slug": "cafe",
+    "subcategory": "Garden Cafe & Dining",
+    "description": "Kawasan kuliner dan kafe tematik di Ciumbuleuit Bandung dengan taman hijau luas yang menyatukan berbagai tenant kopi, bakery, dan restoran.",
+    "address": "Jl. Rancabentang No. 28, Ciumbuleuit, Cidadap",
+    "city": "Bandung",
+    "province": "Jawa Barat",
+    "latitude": -6.8758,
+    "longitude": 107.6064,
+    "ticket_price": "Rp 40.000 - Rp 150.000",
+    "operational_hours": "07:00 - 22:00 WIB",
+    "is_open": true,
+    "current_condition": "Area taman dan playground ramah anak buka normal.",
+    "avg_rating": 4.6,
+    "review_count": 3100,
+    "phone": "+62 22 2030808",
+    "website": "https://narapark.id",
+    "google_maps_url": "https://maps.google.com/?q=-6.8758,107.6064",
+    "price_level": 2,
+    "facilities": ["Taman Terbuka", "Kids Playground", "Wi-Fi", "Valet Parking", "Mushola"],
+    "tags": ["cafe", "garden", "bandung", "ciumbuleuit", "keluarga"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Area duduk estetik di Nara Park Bandung",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Tempatnya luas, asri, dan pilihan kafe maupun makanannya beragam."}
+    ]
+  },
+  {
+    "name": "Revolver Espresso Seminyak",
+    "category_slug": "cafe",
+    "subcategory": "Boutique Coffee House",
+    "description": "Kafe kopi ikonik di gang Seminyak dengan interior industrial vintage, sajian espresso berkualitas tinggi, dan menu sarapan sepanjang hari.",
+    "address": "Jl. Kayu Aya Gang 51, Seminyak, Kuta",
+    "city": "Badung",
+    "province": "Bali",
+    "latitude": -8.6852,
+    "longitude": 115.1563,
+    "ticket_price": "Rp 45.000 - Rp 150.000",
+    "operational_hours": "07:00 - 23:00 WITA",
+    "is_open": true,
+    "current_condition": "Buka normal, suasana ramai wisatawan di jam brunch.",
+    "avg_rating": 4.6,
+    "review_count": 3420,
+    "phone": "+62 812 3842 8343",
+    "website": "https://revolverespresso.com",
+    "google_maps_url": "https://maps.google.com/?q=-8.6852,115.1563",
+    "price_level": 2,
+    "facilities": ["AC Indoor", "Wi-Fi", "All-day Breakfast", "Barista Bar"],
+    "tags": ["cafe", "seminyak", "bali", "espresso", "brunch"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Kopi dan interior bergaya industrial di Seminyak",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Flat white dan espresso tonic-nya sangat nikmat."}
+    ]
+  },
+  {
+    "name": "Tekodeko Koffiehuis Semarang",
+    "category_slug": "cafe",
+    "subcategory": "Heritage Cafe",
+    "description": "Kafe klasik di kawasan Kota Lama Semarang yang menempati bangunan cagar budaya kolonial dengan menu kopi rempah dan kue tradisional.",
+    "address": "Jl. Letjen Suprapto No. 44, Kota Lama",
+    "city": "Semarang",
+    "province": "Jawa Tengah",
+    "latitude": -6.9685,
+    "longitude": 110.4281,
+    "ticket_price": "Rp 25.000 - Rp 70.000",
+    "operational_hours": "09:00 - 22:00 WIB",
+    "is_open": true,
+    "current_condition": "Area Kota Lama ramai wisatawan, lantai 2 tersedia.",
+    "avg_rating": 4.6,
+    "review_count": 1680,
+    "phone": "+62 24 86578910",
+    "website": "",
+    "google_maps_url": "https://maps.google.com/?q=-6.9685,110.4281",
+    "price_level": 2,
+    "facilities": ["Bangunan Heritage", "AC", "Wi-Fi", "Area Foto"],
+    "tags": ["cafe", "semarang", "kota-lama", "heritage"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Suasana kafe klasik di Kota Lama Semarang",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Tempat ngopi yang estetik setelah berkeliling Kota Lama."}
+    ]
+  },
+  {
+    "name": "The Trans Luxury Hotel Bandung",
+    "category_slug": "hotel",
+    "subcategory": "Hotel Bintang 5",
+    "description": "Hotel mewah bintang 5 di pusat Kota Bandung yang terintegrasi dengan Trans Studio Mall, memiliki kolam renang pantai berpasir putih dan fasilitas lengkap.",
+    "address": "Jl. Gatot Subroto No. 289, Cibangkong, Batununggal",
+    "city": "Bandung",
+    "province": "Jawa Barat",
+    "latitude": -6.9255,
+    "longitude": 107.6365,
+    "ticket_price": "Mulai Rp 1.850.000 / malam",
+    "operational_hours": "Check-in 15:00 / Check-out 12:00 WIB (24 Jam)",
+    "is_open": true,
+    "current_condition": "Kamar tersedia, kolam renang dan lounge beroperasi normal.",
+    "avg_rating": 4.8,
+    "review_count": 6420,
+    "phone": "+62 22 87348888",
+    "website": "https://www.thetranshotel.com",
+    "google_maps_url": "https://maps.google.com/?q=-6.9255,107.6365",
+    "price_level": 4,
+    "facilities": ["Kolam Renang Pasir Putih", "Spa", "Fitness Center", "Ballroom", "Akses Mall"],
+    "tags": ["hotel", "bintang-5", "bandung", "luxury", "staycation"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Area kolam renang dan fasad The Trans Luxury Hotel Bandung",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Pelayanan sangat prima, sarapan bervariasi, dan sangat nyaman untuk keluarga."}
+    ]
+  },
+  {
+    "name": "de Braga by ARTOTEL",
+    "category_slug": "hotel",
+    "subcategory": "Boutique Art Hotel",
+    "description": "Hotel butik bertema seni kontemporer yang terletak strategis di Jalan Braga, memadukan desain modern dan nuansa heritage pusat Kota Bandung.",
+    "address": "Jl. Braga No. 10, Braga, Sumur Bandung",
+    "city": "Bandung",
+    "province": "Jawa Barat",
+    "latitude": -6.9195,
+    "longitude": 107.6092,
+    "ticket_price": "Mulai Rp 750.000 / malam",
+    "operational_hours": "24 Jam (Resepsionis)",
+    "is_open": true,
+    "current_condition": "Beroperasi normal, dekat area pedestrian Jalan Braga.",
+    "avg_rating": 4.6,
+    "review_count": 2890,
+    "phone": "+62 22 86016100",
+    "website": "https://artotelgroup.com",
+    "google_maps_url": "https://maps.google.com/?q=-6.9195,107.6092",
+    "price_level": 3,
+    "facilities": ["Galeri Seni", "Kolam Renang", "Restoran B10", "Wi-Fi", "Parkir"],
+    "tags": ["hotel", "braga", "bandung", "boutique", "artotel"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Eksterior dan kamar bergaya modern di de Braga by ARTOTEL",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Lokasinya tepat di Jalan Braga, tinggal jalan kaki ke banyak kafe dan wisata."}
+    ]
+  },
+  {
+    "name": "Hotel Indonesia Kempinski Jakarta",
+    "category_slug": "hotel",
+    "subcategory": "Heritage Luxury Hotel",
+    "description": "Hotel bersejarah bintang 5 yang menjadi landmark ibu kota tepat di Bundaran HI, menawarkan kemewahan kelas dunia dan akses langsung ke Grand Indonesia.",
+    "address": "Jl. M.H. Thamrin No. 1, Menteng",
+    "city": "Jakarta Pusat",
+    "province": "DKI Jakarta",
+    "latitude": -6.1951,
+    "longitude": 106.8226,
+    "ticket_price": "Mulai Rp 2.800.000 / malam",
+    "operational_hours": "24 Jam",
+    "is_open": true,
+    "current_condition": "Sky Pool dan Signatures Restaurant beroperasi normal.",
+    "avg_rating": 4.7,
+    "review_count": 7850,
+    "phone": "+62 21 23583800",
+    "website": "https://www.kempinski.com/jakarta",
+    "google_maps_url": "https://maps.google.com/?q=-6.1951,106.8226",
+    "price_level": 4,
+    "facilities": ["Rooftop Pool", "Kempinski The Spa", "Fine Dining", "Helipad", "Akses Mall"],
+    "tags": ["hotel", "jakarta", "bundaran-hi", "luxury", "kempinski"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Interior mewah Hotel Indonesia Kempinski menghadap Bundaran HI",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Pemandangan Bundaran HI dari kamar sangat ikonik dan pelayanannya berkelas."}
+    ]
+  },
+  {
+    "name": "Fairmont Jakarta",
+    "category_slug": "hotel",
+    "subcategory": "Hotel Bintang 5",
+    "description": "Hotel mewah bintang 5 di kawasan Senayan dengan kamar dan suite luas, lapangan golf di seberang jalan, serta akses terowongan langsung ke Plaza Senayan.",
+    "address": "Jl. Asia Afrika No. 8, Gelora, Tanah Abang",
+    "city": "Jakarta Pusat",
+    "province": "DKI Jakarta",
+    "latitude": -6.2248,
+    "longitude": 106.7987,
+    "ticket_price": "Mulai Rp 2.500.000 / malam",
+    "operational_hours": "24 Jam",
+    "is_open": true,
+    "current_condition": "Seluruh fasilitas hotel dan restoran Spectrum buka normal.",
+    "avg_rating": 4.7,
+    "review_count": 5320,
+    "phone": "+62 21 29703333",
+    "website": "https://www.fairmont.com/jakarta",
+    "google_maps_url": "https://maps.google.com/?q=-6.2248,106.7987",
+    "price_level": 4,
+    "facilities": ["Outdoor Pool", "Willow Stream Spa", "Fitness", "Sky Lounge K22"],
+    "tags": ["hotel", "senayan", "jakarta", "luxury"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Kamar elegan dengan pemandangan skyline Jakarta",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Kamarnya luas dan nyaman, sarapan di Spectrum sangat lengkap."}
+    ]
+  },
+  {
+    "name": "The Phoenix Hotel Yogyakarta - MGallery",
+    "category_slug": "hotel",
+    "subcategory": "Heritage Boutique Hotel",
+    "description": "Hotel kolonial bersejarah sejak tahun 1918 di dekat Tugu Yogyakarta dengan arsitektur Jawa-Eropa yang elegan dan halaman kolam renang tenang.",
+    "address": "Jl. Jend. Sudirman No. 9, Gowongan, Jetis",
+    "city": "Yogyakarta",
+    "province": "DI Yogyakarta",
+    "latitude": -7.7824,
+    "longitude": 110.3688,
+    "ticket_price": "Mulai Rp 1.150.000 / malam",
+    "operational_hours": "24 Jam",
+    "is_open": true,
+    "current_condition": "Beroperasi normal, berjarak jalan kaki dari Tugu Jogja.",
+    "avg_rating": 4.7,
+    "review_count": 4120,
+    "phone": "+62 274 566617",
+    "website": "https://all.accor.com",
+    "google_maps_url": "https://maps.google.com/?q=-7.7824,110.3688",
+    "price_level": 3,
+    "facilities": ["Kolam Renang Taman", "Spa", "Restoran Paprika", "Museum Mini"],
+    "tags": ["hotel", "yogyakarta", "heritage", "mgallery", "tugu"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Halaman kolam renang klasik di The Phoenix Hotel Yogyakarta",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Atmosfer heritage-nya sangat terasa, dekat dengan Tugu dan Malioboro."}
+    ]
+  },
+  {
+    "name": "Yogyakarta Marriott Hotel",
+    "category_slug": "hotel",
+    "subcategory": "Hotel Bintang 5",
+    "description": "Hotel modern bintang 5 dengan kolam renang laguna terpanjang di Yogyakarta dan akses langsung menuju Pakuwon Mall Jogja.",
+    "address": "Jl. Ring Road Utara, Condongcatur, Depok",
+    "city": "Sleman",
+    "province": "DI Yogyakarta",
+    "latitude": -7.7595,
+    "longitude": 110.3991,
+    "ticket_price": "Mulai Rp 1.650.000 / malam",
+    "operational_hours": "24 Jam",
+    "is_open": true,
+    "current_condition": "Okupansi akhir pekan tinggi, disarankan reservasi lebih awal.",
+    "avg_rating": 4.8,
+    "review_count": 4950,
+    "phone": "+62 274 6000888",
+    "website": "https://www.marriott.com",
+    "google_maps_url": "https://maps.google.com/?q=-7.7595,110.3991",
+    "price_level": 4,
+    "facilities": ["Infinity Pool", "Quan Spa", "M Club Lounge", "Akses Mall"],
+    "tags": ["hotel", "yogyakarta", "marriott", "bintang-5"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Kolam renang dan area resor Yogyakarta Marriott Hotel",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Kolam renangnya luas dan kamar sangat bersih serta modern."}
+    ]
+  },
+  {
+    "name": "The Apurva Kempinski Bali",
+    "category_slug": "hotel",
+    "subcategory": "Luxury Cliff Resort",
+    "description": "Resor mewah bintang 5 di tebing Nusa Dua yang terinspirasi dari kemegahan kerajaan Nusantara, dengan restoran akuarium bawah laut Koral dan pantai pribadi.",
+    "address": "Jl. Raya Nusa Dua Selatan, Sawangan, Kuta Selatan",
+    "city": "Badung",
+    "province": "Bali",
+    "latitude": -8.8286,
+    "longitude": 115.2155,
+    "ticket_price": "Mulai Rp 4.500.000 / malam",
+    "operational_hours": "24 Jam",
+    "is_open": true,
+    "current_condition": "Pantai pribadi dan seluruh restoran termasuk Koral buka normal.",
+    "avg_rating": 4.9,
+    "review_count": 6210,
+    "phone": "+62 361 2092288",
+    "website": "https://www.kempinski.com/bali",
+    "google_maps_url": "https://maps.google.com/?q=-8.8286,115.2155",
+    "price_level": 4,
+    "facilities": ["Private Beach", "Koral Underwater Restaurant", "Infinity Pool", "Apurva Spa"],
+    "tags": ["hotel", "resort", "bali", "nusa-dua", "luxury"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Arsitektur megah tebing Nusa Dua di The Apurva Kempinski Bali",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Arsitektur lobi dan pemandangan lautnya benar-benar kelas dunia."}
+    ]
+  },
+  {
+    "name": "Padma Resort Ubud",
+    "category_slug": "hotel",
+    "subcategory": "Forest Valley Resort",
+    "description": "Resor alam mewah di lembah hutan bambu Payangan Ubud yang terkenal dengan kolam renang infinity air hangat sepanjang 89 meter.",
+    "address": "Banjar Carik, Desa Puhu, Payangan",
+    "city": "Gianyar",
+    "province": "Bali",
+    "latitude": -8.3849,
+    "longitude": 115.2689,
+    "ticket_price": "Mulai Rp 3.400.000 / malam",
+    "operational_hours": "24 Jam",
+    "is_open": true,
+    "current_condition": "Udara lembah sejuk, kolam renang air hangat beroperasi normal.",
+    "avg_rating": 4.9,
+    "review_count": 4870,
+    "phone": "+62 361 3011111",
+    "website": "https://padmaresortubud.com",
+    "google_maps_url": "https://maps.google.com/?q=-8.3849,115.2689",
+    "price_level": 4,
+    "facilities": ["89m Heated Infinity Pool", "Animal Garden", "Jogging Track", "Spa"],
+    "tags": ["hotel", "resort", "ubud", "bali", "infinity-pool"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Infinity pool menghadap hutan tropis Ubud",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Infinity pool air hangat di tengah hutan Ubud membuat betah berlama-lama."}
+    ]
+  },
+  {
+    "name": "Katamaran Hotel & Resort Lombok",
+    "category_slug": "hotel",
+    "subcategory": "Beachfront Resort",
+    "description": "Resor tepi pantai di Senggigi Lombok dengan pemandangan langsung ke Gunung Agung Bali saat matahari terbenam.",
+    "address": "Jl. Raya Mangsit, Senggigi, Batu Layar",
+    "city": "Lombok Barat",
+    "province": "Nusa Tenggara Barat",
+    "latitude": -8.4757,
+    "longitude": 116.0394,
+    "ticket_price": "Mulai Rp 1.450.000 / malam",
+    "operational_hours": "24 Jam",
+    "is_open": true,
+    "current_condition": "Cuaca pantai cerah, beach club tepi laut buka normal.",
+    "avg_rating": 4.8,
+    "review_count": 2150,
+    "phone": "+62 370 6193888",
+    "website": "https://katamaranresort.com",
+    "google_maps_url": "https://maps.google.com/?q=-8.4757,116.0394",
+    "price_level": 3,
+    "facilities": ["Private Beach", "Infinity Pool", "Sunset Dining", "Spa"],
+    "tags": ["hotel", "resort", "lombok", "senggigi", "pantai"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Resor tepi pantai dengan kolam renang menghadap laut",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Sunset dari area kolam dan pantai resor sangat indah."}
+    ]
+  },
+  {
+    "name": "Café Batavia Kota Tua",
+    "category_slug": "restoran",
+    "subcategory": "Heritage Restaurant",
+    "description": "Restoran bersejarah di depan Taman Fatahillah Jakarta yang menempati gedung kolonial abad ke-19 dengan koleksi foto antik dan sajian Nusantara-Eropa.",
+    "address": "Jl. Pintu Besar Utara No. 14, Pinangsia, Tamansari",
+    "city": "Jakarta Barat",
+    "province": "DKI Jakarta",
+    "latitude": -6.1345,
+    "longitude": 106.8127,
+    "ticket_price": "Rp 85.000 - Rp 250.000",
+    "operational_hours": "09:00 - 23:00 WIB",
+    "is_open": true,
+    "current_condition": "Lantai 2 menghadap Alun-alun Fatahillah tersedia untuk makan malam.",
+    "avg_rating": 4.5,
+    "review_count": 4650,
+    "phone": "+62 21 6915531",
+    "website": "https://cafebatavia.com",
+    "google_maps_url": "https://maps.google.com/?q=-6.1345,106.8127",
+    "price_level": 3,
+    "facilities": ["Ruang VIP Kolonial", "Live Music", "AC", "Pemandangan Taman Fatahillah"],
+    "tags": ["restoran", "jakarta", "kota-tua", "heritage"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Interior klasik penuh sejarah di Café Batavia",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Atmosfer klasiknya tiada dua di Jakarta, wajib duduk di dekat jendela lantai 2."}
+    ]
+  },
+  {
+    "name": "The House of Raminten",
+    "category_slug": "restoran",
+    "subcategory": "Restoran Tradisional Jawa",
+    "description": "Restoran tematik khas budaya Jawa di Yogyakarta yang memadukan dekorasi gamelan, aroma dupa tradisional, dan hidangan khas Jawa dengan harga terjangkau.",
+    "address": "Jl. Faridan M Noto No. 7, Kotabaru, Gondokusuman",
+    "city": "Yogyakarta",
+    "province": "DI Yogyakarta",
+    "latitude": -7.7848,
+    "longitude": 110.3712,
+    "ticket_price": "Rp 20.000 - Rp 75.000",
+    "operational_hours": "09:00 - 24:00 WIB",
+    "is_open": true,
+    "current_condition": "Buka hingga tengah malam, waktu tunggu makan malam sekitar 15 menit.",
+    "avg_rating": 4.5,
+    "review_count": 12400,
+    "phone": "+62 274 547315",
+    "website": "",
+    "google_maps_url": "https://maps.google.com/?q=-7.7848,110.3712",
+    "price_level": 1,
+    "facilities": ["Parkir", "Ruang Lesehan", "Mushola", "Live Gamelan"],
+    "tags": ["restoran", "yogyakarta", "jawa", "kotabaru"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Suasana hangat restoran tradisional di Yogyakarta",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Nuansa Jawanya sangat kental dan porsi makanannya pas di kantong."}
+    ]
+  },
+  {
+    "name": "Motel Mexicola Seminyak",
+    "category_slug": "restoran",
+    "subcategory": "Themed Restaurant & Bar",
+    "description": "Restoran dan bar penuh warna bertema Meksiko di jantung Seminyak Bali yang terkenal dengan interior fotogenik, taco autentik, dan suasana meriah.",
+    "address": "Jl. Kayu Jati No. 9X, Kerobokan Kelod, Kuta Utara",
+    "city": "Badung",
+    "province": "Bali",
+    "latitude": -8.6805,
+    "longitude": 115.1544,
+    "ticket_price": "Rp 150.000 - Rp 350.000",
+    "operational_hours": "11:00 - 01:00 WITA",
+    "is_open": true,
+    "current_condition": "Reservasi makan malam disarankan saat akhir pekan.",
+    "avg_rating": 4.6,
+    "review_count": 7650,
+    "phone": "+62 361 736688",
+    "website": "https://motelmexicola.info",
+    "google_maps_url": "https://maps.google.com/?q=-8.6805,115.1544",
+    "price_level": 3,
+    "facilities": ["Courtyard Dining", "Cocktail Bar", "Valet Parking", "Music"],
+    "tags": ["restoran", "seminyak", "bali", "meksiko", "hiburan"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Dekorasi penuh warna di Motel Mexicola Seminyak",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Desain interiornya unik banget, taco dan suasananya seru untuk makan malam."}
+    ]
+  },
+  {
+    "name": "Bebek Tepi Sawah Ubud",
+    "category_slug": "restoran",
+    "subcategory": "Restoran Khas Bali",
+    "description": "Restoran legendaris di Ubud yang menyajikan bebek goreng renyah khas Bali di tengah gazebo bambu yang dikelilingi hamparan sawah hijau.",
+    "address": "Jl. Raya Goa Gajah, Peliatan, Ubud",
+    "city": "Gianyar",
+    "province": "Bali",
+    "latitude": -8.5227,
+    "longitude": 115.2768,
+    "ticket_price": "Rp 90.000 - Rp 220.000",
+    "operational_hours": "10:00 - 22:00 WITA",
+    "is_open": true,
+    "current_condition": "Area saung tepi sawah tersedia.",
+    "avg_rating": 4.6,
+    "review_count": 6920,
+    "phone": "+62 361 975656",
+    "website": "https://bebektepisawah.com",
+    "google_maps_url": "https://maps.google.com/?q=-8.5227,115.2768",
+    "price_level": 2,
+    "facilities": ["Gazebo Sawah", "Parkir Bus & Mobil", "Galeri Seni", "Wi-Fi"],
+    "tags": ["restoran", "bali", "ubud", "bebek", "sawah"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Santap hidangan khas Bali di tepi sawah Ubud",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Crispy duck dan sambal matah-nya mantap, suasana sawahnya menenangkan."}
+    ]
+  },
+  {
+    "name": "Braga Permai Restaurant",
+    "category_slug": "restoran",
+    "subcategory": "Heritage Restaurant & Bakery",
+    "description": "Restoran legendaris yang berdiri sejak 1918 di Jalan Braga Bandung, terkenal dengan hidangan Nusantara, masakan Eropa klasik, dan es krim serta kue jadul.",
+    "address": "Jl. Braga No. 58, Braga, Sumur Bandung",
+    "city": "Bandung",
+    "province": "Jawa Barat",
+    "latitude": -6.9175,
+    "longitude": 107.6094,
+    "ticket_price": "Rp 45.000 - Rp 150.000",
+    "operational_hours": "08:00 - 22:00 WIB",
+    "is_open": true,
+    "current_condition": "Area teras pedestrian dan ruang indoor nyaman.",
+    "avg_rating": 4.6,
+    "review_count": 3890,
+    "phone": "+62 22 4233778",
+    "website": "",
+    "google_maps_url": "https://maps.google.com/?q=-6.9175,107.6094",
+    "price_level": 2,
+    "facilities": ["Teras Jalan Braga", "Bakery Klasik", "Wi-Fi", "Ruang Keluarga"],
+    "tags": ["restoran", "braga", "bandung", "heritage", "bakery"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Restoran ikonik Braga Permai di koridor Jalan Braga",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Tempat wajib di Braga untuk menikmati hidangan klasik dan kue tradisional."}
+    ]
+  },
+  {
+    "name": "Plataran Dharmawangsa",
+    "category_slug": "restoran",
+    "subcategory": "Fine Dining Nusantara",
+    "description": "Restoran fine dining masakan Indonesia di rumah joglo kayu jati bersejarah berusia ratusan tahun di kawasan elite Dharmawangsa Jakarta Selatan.",
+    "address": "Jl. Dharmawangsa Raya No. 6, Kebayoran Baru",
+    "city": "Jakarta Selatan",
+    "province": "DKI Jakarta",
+    "latitude": -6.2569,
+    "longitude": 106.8031,
+    "ticket_price": "Rp 200.000 - Rp 500.000",
+    "operational_hours": "11:00 - 22:00 WIB",
+    "is_open": true,
+    "current_condition": "Buka normal, tersedia ruang makan privat untuk keluarga dan tamu VIP.",
+    "avg_rating": 4.8,
+    "review_count": 3120,
+    "phone": "+62 21 29044167",
+    "website": "https://www.plataran.com",
+    "google_maps_url": "https://maps.google.com/?q=-6.2569,106.8031",
+    "price_level": 4,
+    "facilities": ["Valet Parking", "Private Dining Joglo", "Mushola", "Taman Asri"],
+    "tags": ["restoran", "fine-dining", "jakarta", "nusantara", "plataran"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Santap masakan Nusantara elegan di Plataran Dharmawangsa",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Arsitektur joglonya sangat megah dan rasa masakan Indonesianya autentik."}
+    ]
+  },
+  {
+    "name": "Kayuputi Restaurant Nusa Dua",
+    "category_slug": "restoran",
+    "subcategory": "Oceanfront Fine Dining",
+    "description": "Restoran tepi pantai di The St. Regis Bali Resort yang menyajikan hidangan laut Asia-Eropa berkelas dengan panorama Samudra Hindia.",
+    "address": "Kawasan Pariwisata Nusa Dua Lot S6",
+    "city": "Badung",
+    "province": "Bali",
+    "latitude": -8.8114,
+    "longitude": 115.2287,
+    "ticket_price": "Rp 450.000 - Rp 1.200.000",
+    "operational_hours": "12:00 - 22:30 WITA",
+    "is_open": true,
+    "current_condition": "Sunday brunch dan dinner tepi pantai beroperasi normal.",
+    "avg_rating": 4.8,
+    "review_count": 1480,
+    "phone": "+62 361 3006786",
+    "website": "https://www.kayuputirestaurant.com",
+    "google_maps_url": "https://maps.google.com/?q=-8.8114,115.2287",
+    "price_level": 4,
+    "facilities": ["Oceanfront Seating", "Sommelier Wine Cellar", "Valet"],
+    "tags": ["restoran", "fine-dining", "bali", "nusa-dua", "seafood"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Fine dining tepi pantai di kawasan Nusa Dua",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Pelayanan sempurna, makanan laut segar dengan pemandangan laut langsung."}
+    ]
+  },
+  {
+    "name": "Sate Klathak Pak Bari",
+    "category_slug": "kuliner",
+    "subcategory": "Kuliner Legendaris",
+    "description": "Kuliner sate kambing legendaris khas Bantul yang dibakar menggunakan jeruji besi dan hanya dibumbui garam dengan kuah gulai gurih.",
+    "address": "Pasar Wonokromo, Jl. Imogiri Timur KM 10, Pleret",
+    "city": "Bantul",
+    "province": "DI Yogyakarta",
+    "latitude": -7.8726,
+    "longitude": 110.3914,
+    "ticket_price": "Rp 30.000 - Rp 60.000",
+    "operational_hours": "18:30 - 23:30 WIB",
+    "is_open": true,
+    "current_condition": "Buka sore hingga malam, ramai dikunjungi wisatawan.",
+    "avg_rating": 4.6,
+    "review_count": 4890,
+    "phone": "",
+    "website": "",
+    "google_maps_url": "https://maps.google.com/?q=-7.8726,110.3914",
+    "price_level": 1,
+    "facilities": ["Area Pasar Tradisional", "Parkir Motor & Mobil"],
+    "tags": ["kuliner", "sate-klathak", "bantul", "yogyakarta"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Sate bakar tradisional khas Yogyakarta",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Dagingnya empuk tidak bau prengus, kuah gulainya gurih pas."}
+    ]
+  },
+  {
+    "name": "Gudeg Yu Djum Wijilan",
+    "category_slug": "kuliner",
+    "subcategory": "Kuliner Khas Daerah",
+    "description": "Pusat kuliner gudeg kering legendaris Yogyakarta sejak 1951 di Kampung Gudeg Wijilan, lengkap dengan krecek pedas dan kemasan kendil oleh-oleh.",
+    "address": "Jl. Wijilan No. 167, Panembahan, Kraton",
+    "city": "Yogyakarta",
+    "province": "DI Yogyakarta",
+    "latitude": -7.8045,
+    "longitude": 110.3669,
+    "ticket_price": "Rp 25.000 - Rp 70.000",
+    "operational_hours": "06:00 - 22:00 WIB",
+    "is_open": true,
+    "current_condition": "Tersedia makan di tempat maupun kemasan besek/kendil untuk perjalanan.",
+    "avg_rating": 4.6,
+    "review_count": 6320,
+    "phone": "+62 274 373380",
+    "website": "https://gudegyudjum.com",
+    "google_maps_url": "https://maps.google.com/?q=-7.8045,110.3669",
+    "price_level": 1,
+    "facilities": ["Kemasan Oleh-Oleh", "Area Makan Indoor", "Parkir"],
+    "tags": ["kuliner", "gudeg", "wijilan", "yogyakarta"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Hidangan kuliner khas Nusantara di Yogyakarta",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Rasa gudeg klasik yang selalu jadi langganan oleh-oleh dari Jogja."}
+    ]
+  },
+  {
+    "name": "Warung Mak Beng Sanur",
+    "category_slug": "kuliner",
+    "subcategory": "Kuliner Seafood Bali",
+    "description": "Warung legendaris di tepi Pantai Sanur sejak 1941 dengan satu menu ikonik: sup kepala ikan hangat, ikan laut goreng renyah, dan sambal pedas khas.",
+    "address": "Jl. Hang Tuah No. 45, Sanur Kaja, Denpasar Selatan",
+    "city": "Denpasar",
+    "province": "Bali",
+    "latitude": -8.6744,
+    "longitude": 115.2636,
+    "ticket_price": "Rp 55.000 / porsi paket",
+    "operational_hours": "08:00 - 22:00 WITA",
+    "is_open": true,
+    "current_condition": "Antrean ramai saat jam makan siang, dekat dermaga Sanur.",
+    "avg_rating": 4.7,
+    "review_count": 8210,
+    "phone": "+62 361 282633",
+    "website": "",
+    "google_maps_url": "https://maps.google.com/?q=-8.6744,115.2636",
+    "price_level": 1,
+    "facilities": ["Area Makan Terbuka", "Dekat Pantai Sanur"],
+    "tags": ["kuliner", "bali", "sanur", "sup-ikan", "legendaris"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Sajian sup ikan dan ikan goreng segar khas Sanur",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Sup ikannya segar dan sambalnya juara, wajib mampir sebelum menyeberang ke Nusa Penida."}
+    ]
+  },
+  {
+    "name": "Paskal Food Market Bandung",
+    "category_slug": "kuliner",
+    "subcategory": "Pusat Kuliner Malam",
+    "description": "Pusat jajanan dan kuliner terbuka terbesar di Bandung dengan lebih dari 1.000 menu dari makanan tradisional Sunda, bakmi, hingga jajanan modern.",
+    "address": "Jl. Pasir Kaliki No. 25-27, Kebon Jeruk, Andir",
+    "city": "Bandung",
+    "province": "Jawa Barat",
+    "latitude": -6.9154,
+    "longitude": 107.5944,
+    "ticket_price": "Rp 25.000 - Rp 100.000",
+    "operational_hours": "11:00 - 23:30 WIB",
+    "is_open": true,
+    "current_condition": "Live music malam hari tersedia, tempat duduk area terbuka cukup banyak.",
+    "avg_rating": 4.6,
+    "review_count": 9100,
+    "phone": "",
+    "website": "",
+    "google_maps_url": "https://maps.google.com/?q=-6.9154,107.5944",
+    "price_level": 2,
+    "facilities": ["100+ Tenant Kuliner", "Parkir Luas", "Mushola", "Live Music"],
+    "tags": ["kuliner", "bandung", "food-market", "street-food"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Ragam kuliner malam di Paskal Food Market Bandung",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Pilihan makanannya super lengkap, cocok untuk makan bersama rombongan."}
+    ]
+  },
+  {
+    "name": "Coto Nusantara Makassar",
+    "category_slug": "kuliner",
+    "subcategory": "Kuliner Khas Makassar",
+    "description": "Warung coto Makassar legendaris di kawasan Pantai Losari yang terkenal dengan kuah rempah kacang tanah kental dan ketupat.",
+    "address": "Jl. Nusantara No. 32, Pattunuang, Wajo",
+    "city": "Makassar",
+    "province": "Sulawesi Selatan",
+    "latitude": -5.1292,
+    "longitude": 119.4068,
+    "ticket_price": "Rp 35.000 - Rp 60.000",
+    "operational_hours": "07:00 - 17:00 WITA",
+    "is_open": true,
+    "current_condition": "Buka pagi hingga sore, daging dan jeroan lengkap tersedia.",
+    "avg_rating": 4.7,
+    "review_count": 3740,
+    "phone": "+62 411 3628382",
+    "website": "",
+    "google_maps_url": "https://maps.google.com/?q=-5.1292,119.4068",
+    "price_level": 1,
+    "facilities": ["AC", "Parkir", "Pesan Antar"],
+    "tags": ["kuliner", "makassar", "coto", "sulawesi-selatan"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Sajian sup rempah tradisional Coto Makassar",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Kuahnya kental berempah dan dagingnya empuk sekali."}
+    ]
+  },
+  {
+    "name": "Candi Borobudur",
+    "category_slug": "budaya",
+    "subcategory": "Situs Warisan Dunia UNESCO",
+    "description": "Candi Buddha terbesar di dunia dari abad ke-9 Masehi yang memiliki ribuan panel relief dan ratusan arca Buddha dengan latar Pegunungan Menoreh.",
+    "address": "Jl. Badrawati, Kw. Candi Borobudur, Borobudur",
+    "city": "Magelang",
+    "province": "Jawa Tengah",
+    "latitude": -7.6079,
+    "longitude": 110.2038,
+    "ticket_price": "Rp 50.000 (Pelataran) / Rp 120.000 (Naik Struktur)",
+    "operational_hours": "06:30 - 17:00 WIB",
+    "is_open": true,
+    "current_condition": "Kuota naik struktur candi dibuka per sesi dengan sandal upanat.",
+    "avg_rating": 4.8,
+    "review_count": 21500,
+    "phone": "+62 293 788266",
+    "website": "https://ticket.borobudurpark.com",
+    "google_maps_url": "https://maps.google.com/?q=-7.6079,110.2038",
+    "price_level": 2,
+    "facilities": ["Museum Karmawibhangga", "Shuttle Listrik", "Pemandu Resmi", "Mushola", "Parkir"],
+    "tags": ["budaya", "candi", "unesco", "borobudur", "magelang"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1596402184320-417e7178b2cd?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Stupa ikonik Candi Borobudur saat pagi hari",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Megah dan penuh nilai sejarah, wajib memesan tiket naik struktur dari jauh hari."}
+    ]
+  },
+  {
+    "name": "Candi Prambanan",
+    "category_slug": "budaya",
+    "subcategory": "Situs Warisan Dunia UNESCO",
+    "description": "Kompleks candi Hindu terbesar di Indonesia yang dibangun pada abad ke-9, menjulang setinggi 47 meter dan menjadi lokasi pertunjukan Sendratari Ramayana.",
+    "address": "Jl. Raya Solo - Yogyakarta No. 16, Kranggan, Bokoharjo",
+    "city": "Sleman",
+    "province": "DI Yogyakarta",
+    "latitude": -7.752,
+    "longitude": 110.4915,
+    "ticket_price": "Rp 50.000 (WNI)",
+    "operational_hours": "06:30 - 17:00 WIB",
+    "is_open": true,
+    "current_condition": "Area candi utama dibuka normal, pertunjukan Ramayana malam berlangsung sesuai jadwal.",
+    "avg_rating": 4.8,
+    "review_count": 18900,
+    "phone": "+62 274 496401",
+    "website": "https://ticket.borobudurpark.com",
+    "google_maps_url": "https://maps.google.com/?q=-7.7520,110.4915",
+    "price_level": 2,
+    "facilities": ["Taman Rusa", "Kereta Wisata", "Teater Ramayana", "Museum"],
+    "tags": ["budaya", "candi", "prambanan", "yogyakarta", "unesco"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1584810359583-96fc3448beaa?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Menara candi Hindu megah di Kompleks Prambanan",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Siluet candi saat matahari terbenam sangat memukau."}
+    ]
+  },
+  {
+    "name": "Keraton Ngayogyakarta Hadiningrat",
+    "category_slug": "budaya",
+    "subcategory": "Istana & Cagar Budaya",
+    "description": "Istana resmi Kesultanan Ngayogyakarta Hadiningrat yang masih aktif dan menjaga tradisi budaya Jawa, lengkap dengan museum pusaka dan pertunjukan gamelan.",
+    "address": "Jl. Rotowijayan Blok No. 1, Panembahan, Kraton",
+    "city": "Yogyakarta",
+    "province": "DI Yogyakarta",
+    "latitude": -7.8053,
+    "longitude": 110.3642,
+    "ticket_price": "Rp 15.000 (WNI)",
+    "operational_hours": "08:30 - 14:00 WIB (Selasa - Minggu)",
+    "is_open": true,
+    "current_condition": "Pertunjukan seni pagi tersedia di Bangsal Sri Manganti.",
+    "avg_rating": 4.7,
+    "review_count": 9800,
+    "phone": "+62 274 373721",
+    "website": "https://www.kratonjogja.id",
+    "google_maps_url": "https://maps.google.com/?q=-7.8053,110.3642",
+    "price_level": 1,
+    "facilities": ["Abdi Dalem Guide", "Museum Sri Sultan HB IX", "Bangsal Pertunjukan"],
+    "tags": ["budaya", "keraton", "yogyakarta", "sejarah"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1588668214407-6ea9a6d8c272?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Kawasan bersejarah Kesultanan Yogyakarta",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Banyak ilmu sejarah dan budaya Jawa yang bisa dipelajari langsung dari pemandu."}
+    ]
+  },
+  {
+    "name": "Pura Luhur Uluwatu",
+    "category_slug": "budaya",
+    "subcategory": "Pura Tebing & Tari Kecak",
+    "description": "Pura suci umat Hindu Bali yang berdiri megah di tepi tebing karang setinggi 70 meter di atas Samudra Hindia, terkenal dengan pertunjukan Tari Kecak saat senja.",
+    "address": "Pecatu, Kuta Selatan",
+    "city": "Badung",
+    "province": "Bali",
+    "latitude": -8.8291,
+    "longitude": 115.0849,
+    "ticket_price": "Rp 30.000 (WNI) / Kecak Rp 150.000",
+    "operational_hours": "07:00 - 19:00 WITA",
+    "is_open": true,
+    "current_condition": "Pertunjukan Tari Kecak sesi pukul 18:00 WITA dibuka normal.",
+    "avg_rating": 4.7,
+    "review_count": 15400,
+    "phone": "",
+    "website": "",
+    "google_maps_url": "https://maps.google.com/?q=-8.8291,115.0849",
+    "price_level": 2,
+    "facilities": ["Amphitheater Kecak", "Peminjaman Kain & Selendang", "Parkir", "Toilet"],
+    "tags": ["budaya", "pura", "bali", "uluwatu", "tari-kecak"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1555400038-63f5ba517a47?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Pura Luhur Uluwatu di puncak tebing menghadap laut",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Menonton Tari Kecak dengan latar belakang sunset di Uluwatu sungguh tak terlupakan."}
+    ]
+  },
+  {
+    "name": "Museum Geologi Bandung",
+    "category_slug": "budaya",
+    "subcategory": "Museum Sains & Sejarah",
+    "description": "Museum cagar budaya berarsitektur Art Deco sejak 1929 yang menyimpan ribuan koleksi fosil purba, replika T-Rex, batuan mineral, dan sejarah geologi Nusantara.",
+    "address": "Jl. Diponegoro No. 57, Cihaur Geulis, Cibeunying Kaler",
+    "city": "Bandung",
+    "province": "Jawa Barat",
+    "latitude": -6.9006,
+    "longitude": 107.6214,
+    "ticket_price": "Rp 3.000 - Rp 10.000",
+    "operational_hours": "09:00 - 15:00 WIB (Selasa - Minggu)",
+    "is_open": true,
+    "current_condition": "Ruang pamer fosil dan gunung api terbuka untuk kunjungan umum.",
+    "avg_rating": 4.7,
+    "review_count": 7250,
+    "phone": "+62 22 7213822",
+    "website": "https://museum.geology.esdm.go.id",
+    "google_maps_url": "https://maps.google.com/?q=-6.9006,107.6214",
+    "price_level": 1,
+    "facilities": ["Ruang Pamer Interaktif", "Auditorium", "Toko Suvenir", "Mushola"],
+    "tags": ["budaya", "museum", "bandung", "edukasi", "geologi"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1565060169194-19fabf63012c?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Ruang pamer koleksi sejarah dan fosil di Museum Geologi",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Sangat edukatif untuk anak-anak dan dewasa, tiket masuknya sangat terjangkau."}
+    ]
+  },
+  {
+    "name": "Museum Sejarah Jakarta (Fatahillah)",
+    "category_slug": "budaya",
+    "subcategory": "Museum Sejarah",
+    "description": "Bekas balai kota Batavia abad ke-18 yang kini menjadi museum sejarah perkembangan Kota Jakarta dengan arsitektur neoklasik yang megah.",
+    "address": "Jl. Taman Fatahillah No. 1, Pinangsia, Tamansari",
+    "city": "Jakarta Barat",
+    "province": "DKI Jakarta",
+    "latitude": -6.1352,
+    "longitude": 106.8133,
+    "ticket_price": "Rp 5.000 - Rp 10.000",
+    "operational_hours": "09:00 - 15:00 WIB (Selasa - Minggu)",
+    "is_open": true,
+    "current_condition": "Museum dan kawasan Taman Fatahillah ramai pengunjung.",
+    "avg_rating": 4.6,
+    "review_count": 11200,
+    "phone": "+62 21 6929101",
+    "website": "",
+    "google_maps_url": "https://maps.google.com/?q=-6.1352,106.8133",
+    "price_level": 1,
+    "facilities": ["Galeri Sejarah", "Sepeda Onthel Taman", "Toilet", "Pusat Informasi"],
+    "tags": ["budaya", "museum", "jakarta", "kota-tua", "fatahillah"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1555899434-94d1368aa7af?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Fasad bersejarah Museum Fatahillah di Kota Tua Jakarta",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Ikon wisata sejarah Jakarta yang terawat baik."}
+    ]
+  },
+  {
+    "name": "Lawang Sewu Semarang",
+    "category_slug": "budaya",
+    "subcategory": "Gedung Bersejarah",
+    "description": "Bangunan bersejarah bekas kantor pusat perusahaan kereta api Hindia Belanda yang terkenal dengan ratusan pintu tinggi dan kaca patri artistik.",
+    "address": "Jl. Pemuda No. 160, Sekayu, Semarang Tengah",
+    "city": "Semarang",
+    "province": "Jawa Tengah",
+    "latitude": -6.9839,
+    "longitude": 110.4105,
+    "ticket_price": "Rp 20.000 (Dewasa)",
+    "operational_hours": "08:00 - 20:00 WIB",
+    "is_open": true,
+    "current_condition": "Buka hingga malam dengan pencahayaan arsitektural yang indah.",
+    "avg_rating": 4.7,
+    "review_count": 14600,
+    "phone": "+62 24 3542015",
+    "website": "https://heritage.kai.id",
+    "google_maps_url": "https://maps.google.com/?q=-6.9839,110.4105",
+    "price_level": 1,
+    "facilities": ["Museum Kereta Api", "Pemandu Sejarah", "Taman Tengah", "Parkir"],
+    "tags": ["budaya", "sejarah", "semarang", "lawang-sewu", "arsitektur"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1596402184320-417e7178b2cd?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Lorong bersejarah dengan deretan pintu di Lawang Sewu",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Arsitekturnya megah sekali dan sangat terawat."}
+    ]
+  },
+  {
+    "name": "Taman Mini Indonesia Indah (TMII)",
+    "category_slug": "keluarga",
+    "subcategory": "Taman Budaya & Rekreasi Keluarga",
+    "description": "Taman rekreasi budaya Indonesia seluas 150 hektare dengan anjungan 38 provinsi, kereta gantung, taman burung, dan danau miniatur Nusantara.",
+    "address": "Jl. Taman Mini Indonesia Indah, Ceger, Cipayung",
+    "city": "Jakarta Timur",
+    "province": "DKI Jakarta",
+    "latitude": -6.3024,
+    "longitude": 106.8952,
+    "ticket_price": "Rp 35.000 (Gerbang)",
+    "operational_hours": "06:00 - 20:00 WIB",
+    "is_open": true,
+    "current_condition": "Air mancur menari Tirta Cerita malam hari dan kereta gantung beroperasi normal.",
+    "avg_rating": 4.7,
+    "review_count": 24500,
+    "phone": "+62 21 87792078",
+    "website": "https://tamanmini.com",
+    "google_maps_url": "https://maps.google.com/?q=-6.3024,106.8952",
+    "price_level": 2,
+    "facilities": ["Shuttle Listrik Gratis", "Kereta Gantung", "Taman Burung", "Museum"],
+    "tags": ["keluarga", "tmii", "jakarta", "edukasi", "rekreasi"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1588668214407-6ea9a6d8c272?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Kawasan rekreasi keluarga Taman Mini Indonesia Indah",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Setelah revitalisasi jauh lebih hijau, nyaman, dan ramah pejalan kaki."}
+    ]
+  },
+  {
+    "name": "Dunia Fantasi (Dufan) Ancol",
+    "category_slug": "keluarga",
+    "subcategory": "Theme Park",
+    "description": "Taman hiburan tematik terbesar di Jakarta dengan puluhan wahana seru untuk anak-anak hingga dewasa di kawasan pesisir Taman Impian Jaya Ancol.",
+    "address": "Jl. Lodan Timur No. 7, Ancol, Pademangan",
+    "city": "Jakarta Utara",
+    "province": "DKI Jakarta",
+    "latitude": -6.1253,
+    "longitude": 106.8335,
+    "ticket_price": "Rp 225.000 - Rp 300.000",
+    "operational_hours": "10:00 - 17:00 WIB (Weekday) / 20:00 WIB (Weekend)",
+    "is_open": true,
+    "current_condition": "Wahana utama termasuk Dunia Kartun dan Halilintar beroperasi normal.",
+    "avg_rating": 4.6,
+    "review_count": 31200,
+    "phone": "+62 21 29222222",
+    "website": "https://www.ancol.com",
+    "google_maps_url": "https://maps.google.com/?q=-6.1253,106.8335",
+    "price_level": 3,
+    "facilities": ["40+ Wahana", "Fast Trax", "Restoran", "Mushola", "Stroller Rental"],
+    "tags": ["keluarga", "dufan", "ancol", "jakarta", "theme-park"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1513889961551-628c1e5e2ee9?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Wahana bianglala dan keseruan keluarga di taman hiburan",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Selalu seru untuk liburan keluarga, wahana anak di Dunia Kartun sangat lengkap."}
+    ]
+  },
+  {
+    "name": "Jawa Timur Park 2 (Batu Secret Zoo)",
+    "category_slug": "keluarga",
+    "subcategory": "Kebun Binatang Modern & Museum Satwa",
+    "description": "Kebun binatang modern dan interaktif di Kota Batu dengan ratusan koleksi satwa terawat, Museum Satwa megah, dan wahana permainan keluarga.",
+    "address": "Jl. Oro-Oro Ombo No. 9, Temas, Batu",
+    "city": "Batu",
+    "province": "Jawa Timur",
+    "latitude": -7.8886,
+    "longitude": 112.5297,
+    "ticket_price": "Rp 140.000 - Rp 170.000",
+    "operational_hours": "09:30 - 17:30 WIB",
+    "is_open": true,
+    "current_condition": "Cuaca sejuk Kota Batu, seluruh zona satwa dibuka normal.",
+    "avg_rating": 4.8,
+    "review_count": 22400,
+    "phone": "+62 341 597777",
+    "website": "https://jtp.id",
+    "google_maps_url": "https://maps.google.com/?q=-7.8886,112.5297",
+    "price_level": 3,
+    "facilities": ["Batu Secret Zoo", "Museum Satwa", "E-Bike Rental", "Food Court", "Mushola"],
+    "tags": ["keluarga", "jatim-park", "batu", "malang", "zoo"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1534567153574-2b12153a87f0?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Kebun binatang modern dan ramah keluarga di Kota Batu",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Kebun binatang paling bersih dan lengkap di Indonesia."}
+    ]
+  },
+  {
+    "name": "Dusun Bambu Family Leisure",
+    "category_slug": "keluarga",
+    "subcategory": "Ekowisata Keluarga",
+    "description": "Taman wisata ekowisata keluarga di kaki Gunung Burangrang dengan danau sampan, taman bermain anak, restoran saung, dan jalur jalan kaki asri.",
+    "address": "Jl. Kolonel Masturi KM 11, Kertawangi, Cisarua",
+    "city": "Bandung Barat",
+    "province": "Jawa Barat",
+    "latitude": -6.7897,
+    "longitude": 107.5789,
+    "ticket_price": "Rp 35.000",
+    "operational_hours": "09:00 - 20:00 WIB",
+    "is_open": true,
+    "current_condition": "Wahana air dan shuttle taman beroperasi normal, udara sejuk.",
+    "avg_rating": 4.7,
+    "review_count": 11200,
+    "phone": "+62 22 82782020",
+    "website": "https://dusunbambu.id",
+    "google_maps_url": "https://maps.google.com/?q=-6.7897,107.5789",
+    "price_level": 2,
+    "facilities": ["Danau Sampan", "Playground", "Saung Purbasari", "Shuttle Gratis"],
+    "tags": ["keluarga", "lembang", "bandung", "dusun-bambu", "alam"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Danau dan saung bambu di kawasan Lembang",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Cocok untuk piknik keluarga dan anak-anak sangat senang naik sampan."}
+    ]
+  },
+  {
+    "name": "Taman Safari Indonesia Bogor",
+    "category_slug": "keluarga",
+    "subcategory": "Taman Satwa & Konservasi",
+    "description": "Taman konservasi satwa kelas dunia di Cisarua Puncak yang memungkinkan pengunjung berkeliling melihat satwa bebas berkeliaran dari dalam kendaraan.",
+    "address": "Jl. Kapten Harun Kabir No. 724, Cibeureum, Cisarua",
+    "city": "Bogor",
+    "province": "Jawa Barat",
+    "latitude": -6.7155,
+    "longitude": 106.9522,
+    "ticket_price": "Rp 230.000 - Rp 265.000",
+    "operational_hours": "08:30 - 17:00 WIB",
+    "is_open": true,
+    "current_condition": "Safari Journey, Istana Panda, dan pertunjukan edukasi buka normal.",
+    "avg_rating": 4.7,
+    "review_count": 28500,
+    "phone": "+62 251 8250000",
+    "website": "https://tamansafari.com",
+    "google_maps_url": "https://maps.google.com/?q=-6.7155,106.9522",
+    "price_level": 3,
+    "facilities": ["Safari Journey", "Istana Panda", "Baby Zoo", "Shuttle Bus", "Restoran"],
+    "tags": ["keluarga", "safari", "bogor", "puncak", "satwa"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Pengalaman melihat satwa di habitat alami Taman Safari",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Istana Panda dan Safari Journey selalu menjadi favorit anak-anak."}
+    ]
+  },
+  {
+    "name": "HeHa Sky View Gunungkidul",
+    "category_slug": "spot-foto",
+    "subcategory": "Sky Deck & Restoran",
+    "description": "Destinasi gardu pandang modern di perbukitan Patuk Gunungkidul yang menyajikan panorama Kota Yogyakarta dari ketinggian dan puluhan spot foto estetik.",
+    "address": "Jl. Dlingo-Patuk No. 2, Patuk",
+    "city": "Gunungkidul",
+    "province": "DI Yogyakarta",
+    "latitude": -7.8492,
+    "longitude": 110.4785,
+    "ticket_price": "Rp 20.000 - Rp 25.000",
+    "operational_hours": "10:00 - 21:00 WIB",
+    "is_open": true,
+    "current_condition": "Cuaca cerah, lampu kota Yogyakarta terlihat jelas menjelang malam.",
+    "avg_rating": 4.5,
+    "review_count": 11900,
+    "phone": "+62 274 4357999",
+    "website": "https://hehaskyview.com",
+    "google_maps_url": "https://maps.google.com/?q=-7.8492,110.4785",
+    "price_level": 2,
+    "facilities": ["Sky Glass", "Balon Udara Spot", "Food Stall", "Mushola", "Parkir Luas"],
+    "tags": ["spot-foto", "sky-view", "yogyakarta", "gunungkidul", "sunset"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Panorama senja dari gardu pandang ketinggian",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Waktu terbaik datang pukul 16:30 untuk menikmati sunset dan lampu kota."}
+    ]
+  },
+  {
+    "name": "Tebing Keraton Bandung",
+    "category_slug": "spot-foto",
+    "subcategory": "Gardu Pandang Alam",
+    "description": "Tebing pandang di kawasan Taman Hutan Raya Ir. H. Djuanda dengan pemandangan hamparan hutan pinus hijau dan kabut pagi yang dramatis.",
+    "address": "Ciburial, Kec. Cimenyan",
+    "city": "Bandung",
+    "province": "Jawa Barat",
+    "latitude": -6.834,
+    "longitude": 107.6636,
+    "ticket_price": "Rp 17.000 (WNI)",
+    "operational_hours": "05:00 - 16:00 WIB",
+    "is_open": true,
+    "current_condition": "Jalur kendaraan pagi lancar, lautan kabut tipis terlihat pukul 06:00.",
+    "avg_rating": 4.6,
+    "review_count": 6420,
+    "phone": "",
+    "website": "",
+    "google_maps_url": "https://maps.google.com/?q=-6.8340,107.6636",
+    "price_level": 1,
+    "facilities": ["Gardu Pandang", "Warung Kopi Lokal", "Parkir"],
+    "tags": ["spot-foto", "sunrise", "bandung", "tahura", "tebing-keraton"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Pemandangan lembah hutan pinus dari puncak Tebing Keraton",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Spot sunrise terbaik di Bandung Utara, udaranya sangat segar."}
+    ]
+  },
+  {
+    "name": "Pura Penataran Agung Lempuyang",
+    "category_slug": "spot-foto",
+    "subcategory": "Gerbang Surga & Pura",
+    "description": "Pura bersejarah di lereng Gunung Lempuyang Karangasem yang terkenal dengan gerbang Candi Bentar berlatar megah Gunung Agung Bali.",
+    "address": "Bunutan, Abang, Karangasem",
+    "city": "Karangasem",
+    "province": "Bali",
+    "latitude": -8.3915,
+    "longitude": 115.6311,
+    "ticket_price": "Rp 55.000 (termasuk shuttle lokal)",
+    "operational_hours": "06:00 - 19:00 WITA",
+    "is_open": true,
+    "current_condition": "Langit cerah, puncak Gunung Agung tampak jelas pagi hari.",
+    "avg_rating": 4.7,
+    "review_count": 10800,
+    "phone": "",
+    "website": "",
+    "google_maps_url": "https://maps.google.com/?q=-8.3915,115.6311",
+    "price_level": 2,
+    "facilities": ["Shuttle Bus", "Penyewaan Sarong", "Area Antrean Foto"],
+    "tags": ["spot-foto", "bali", "lempuyang", "gates-of-heaven", "gunung-agung"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Gerbang ikonik berlatar Gunung Agung di Bali Timur",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Datang lebih pagi agar mendapat foto dengan latar Gunung Agung yang bersih."}
+    ]
+  },
+  {
+    "name": "Jembatan Ampera Palembang",
+    "category_slug": "spot-foto",
+    "subcategory": "Landmark Kota",
+    "description": "Jembatan ikonik kebanggaan Sumatera Selatan yang membentang di atas Sungai Musi dengan menara merah megah dan taman tepi sungai Benteng Kuto Besak.",
+    "address": "Jl. Lintas Sumatera, 7 Ulu, Seberang Ulu I",
+    "city": "Palembang",
+    "province": "Sumatera Selatan",
+    "latitude": -2.9917,
+    "longitude": 104.7635,
+    "ticket_price": "Gratis",
+    "operational_hours": "00:00 - 23:59 WIB (24 Jam)",
+    "is_open": true,
+    "current_condition": "Lampu hias malam hari menyala terang, kawasan BKB ramai wisata kuliner.",
+    "avg_rating": 4.7,
+    "review_count": 15200,
+    "phone": "",
+    "website": "",
+    "google_maps_url": "https://maps.google.com/?q=-2.9917,104.7635",
+    "price_level": 1,
+    "facilities": ["Pedestrian Sungai Musi", "Dermaga Perahu Ketek", "Area Kuliner"],
+    "tags": ["spot-foto", "palembang", "ampera", "sungai-musi", "landmark"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Lanskap kota dan jembatan ikonik di tepi sungai saat senja",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Paling indah difoto dari Pelataran Benteng Kuto Besak menjelang maghrib."}
+    ]
+  },
+  {
+    "name": "Bukit Holbung Samosir",
+    "category_slug": "spot-foto",
+    "subcategory": "Bukit Savana",
+    "description": "Bukit perbukitan hijau bergelombang di tepi Danau Toba yang sering dijuluki Bukit Teletubbies, menawarkan panorama 360 derajat Danau Toba.",
+    "address": "Desa Janji Martahan, Harian Boho",
+    "city": "Samosir",
+    "province": "Sumatera Utara",
+    "latitude": 2.5256,
+    "longitude": 98.7114,
+    "ticket_price": "Rp 10.000",
+    "operational_hours": "06:00 - 18:30 WIB",
+    "is_open": true,
+    "current_condition": "Jalur trekking 15 menit dari area parkir dalam kondisi baik.",
+    "avg_rating": 4.8,
+    "review_count": 2940,
+    "phone": "",
+    "website": "",
+    "google_maps_url": "https://maps.google.com/?q=2.5256,98.7114",
+    "price_level": 1,
+    "facilities": ["Area Camping", "Parkir", "Warung Lokal"],
+    "tags": ["spot-foto", "samosir", "danau-toba", "bukit-holbung", "sumatera-utara"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80",
+        "caption": "Perbukitan hijau menghadap Danau Toba dari Bukit Holbung",
+        "is_official": true
+      }
+    ],
+    "sample_reviews": [
+      {"rating": 5, "comment": "Trekking singkat dengan pemandangan Danau Toba yang luar biasa luas."}
+    ]
+  }
+]

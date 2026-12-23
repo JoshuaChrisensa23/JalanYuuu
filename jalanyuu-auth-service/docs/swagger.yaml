@@ -1,0 +1,179 @@
+basePath: /api/v1
+definitions:
+  internal_handlers.LoginRequest:
+    properties:
+      email:
+        example: budi@example.com
+        type: string
+      password:
+        example: Rahasia123!
+        type: string
+    required:
+    - email
+    - password
+    type: object
+  internal_handlers.RegisterRequest:
+    properties:
+      email:
+        example: budi@example.com
+        type: string
+      name:
+        example: Budi Santoso
+        maxLength: 120
+        minLength: 2
+        type: string
+      password:
+        example: Rahasia123!
+        maxLength: 72
+        minLength: 8
+        type: string
+      preferences:
+        example: alam,kuliner
+        type: string
+    required:
+    - email
+    - name
+    - password
+    type: object
+  internal_handlers.UpdatePreferencesRequest:
+    properties:
+      preferences:
+        example: alam,kuliner,spot-foto
+        type: string
+    required:
+    - preferences
+    type: object
+  utils.APIResponse:
+    properties:
+      data: {}
+      error:
+        type: string
+      message:
+        type: string
+      success:
+        type: boolean
+    type: object
+info:
+  contact: {}
+  description: Layanan autentikasi, profil pengguna, preferensi minat, dan status
+    5 level (NewBee - Traveler).
+  title: JalanYuuu Auth Service API
+  version: "1.0"
+paths:
+  /auth/login:
+    post:
+      consumes:
+      - application/json
+      description: Autentikasi pengguna dan mengembalikan JWT token
+      parameters:
+      - description: Kredensial login
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/internal_handlers.LoginRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      summary: Masuk akun
+      tags:
+      - Auth
+  /auth/me:
+    get:
+      description: Menampilkan data akun dan progres menuju level berikutnya (NewBee
+        -> Traveler)
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Profil & progres level pengguna
+      tags:
+      - Auth
+  /auth/preferences:
+    put:
+      consumes:
+      - application/json
+      description: Menyimpan preferensi kategori (comma-separated slugs) untuk personalisasi
+        Top 10 Rekomendasi
+      parameters:
+      - description: Preferensi kategori
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/internal_handlers.UpdatePreferencesRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Perbarui minat kategori pengguna
+      tags:
+      - Auth
+  /auth/register:
+    post:
+      consumes:
+      - application/json
+      description: 'Mendaftarkan akun pengguna baru (default role: user, level: 1
+        NewBee)'
+      parameters:
+      - description: Data registrasi
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/internal_handlers.RegisterRequest'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "409":
+          description: Conflict
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      summary: Daftar akun baru
+      tags:
+      - Auth
+securityDefinitions:
+  BearerAuth:
+    description: 'Masukkan JWT dengan format: Bearer <token>'
+    in: header
+    name: Authorization
+    type: apiKey
+swagger: "2.0"

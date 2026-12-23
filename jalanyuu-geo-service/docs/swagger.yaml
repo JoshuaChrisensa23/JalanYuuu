@@ -1,0 +1,340 @@
+basePath: /api/v1
+definitions:
+  internal_handlers.CheckGeofenceRequest:
+    properties:
+      latitude:
+        example: -6.1754
+        type: number
+      longitude:
+        example: 106.8272
+        type: number
+      nearby_radius_meters:
+        example: 5000
+        type: number
+    required:
+    - latitude
+    - longitude
+    type: object
+  internal_handlers.GeofenceRequest:
+    properties:
+      center_lat:
+        example: -6.1754
+        type: number
+      center_lng:
+        example: 106.8272
+        type: number
+      destination_id:
+        example: 1
+        type: integer
+      fence_type:
+        enum:
+        - circle
+        - polygon
+        example: circle
+        type: string
+      is_active:
+        example: true
+        type: boolean
+      name:
+        example: Area Wisata Monas
+        maxLength: 160
+        minLength: 2
+        type: string
+      notify_message:
+        example: Selamat datang di kawasan Monas!
+        type: string
+      notify_on_enter:
+        example: true
+        type: boolean
+      polygon_coords:
+        items:
+          $ref: '#/definitions/models.GeoPoint'
+        type: array
+      radius_meters:
+        example: 500
+        type: number
+      zone_category:
+        example: destination_area
+        type: string
+    required:
+    - fence_type
+    - name
+    type: object
+  models.GeoPoint:
+    properties:
+      lat:
+        type: number
+      lng:
+        type: number
+    type: object
+  utils.APIResponse:
+    properties:
+      data: {}
+      error:
+        type: string
+      message:
+        type: string
+      success:
+        type: boolean
+    type: object
+info:
+  contact: {}
+  description: Layanan Geocoding (Forward & Reverse via Google/Nominatim) dan Geofencing
+    (Circle & Polygon check, event tracking, dan manajemen zona).
+  title: JalanYuuu Geo Service API
+  version: "1.0"
+paths:
+  /geo/geocode:
+    get:
+      description: Mengubah nama tempat atau alamat menjadi koordinat latitude/longitude
+        beserta detail administratif (Google Geocoding / OSM Nominatim)
+      parameters:
+      - description: Alamat atau nama tempat
+        in: query
+        name: q
+        required: true
+        type: string
+      - default: id
+        description: 'Kode negara (default: id)'
+        in: query
+        name: region
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      summary: Forward Geocoding (Alamat ke Koordinat)
+      tags:
+      - Geo
+  /geo/reverse:
+    get:
+      description: Mengubah koordinat latitude/longitude menjadi alamat lengkap, kota,
+        provinsi, serta mencocokkan destinasi terdekat di database
+      parameters:
+      - description: Latitude
+        in: query
+        name: lat
+        required: true
+        type: number
+      - description: Longitude
+        in: query
+        name: lng
+        required: true
+        type: number
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      summary: Reverse Geocoding (Koordinat ke Alamat)
+      tags:
+      - Geo
+  /geofences:
+    get:
+      description: Mengambil daftar batas area geofencing (lingkaran atau poligon)
+        untuk destinasi atau zona wisata
+      parameters:
+      - description: Filter ID Destinasi
+        in: query
+        name: destination_id
+        type: integer
+      - description: Filter kategori zona
+        in: query
+        name: zone_category
+        type: string
+      - description: Filter status aktif
+        in: query
+        name: is_active
+        type: boolean
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      summary: Daftar data Geofence
+      tags:
+      - Geofencing
+  /geofences/{id}:
+    get:
+      description: Mengambil detail satu geofence berdasarkan ID
+      parameters:
+      - description: ID Geofence
+        in: path
+        name: id
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "404":
+          description: Not Found
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      summary: Detail Geofence
+      tags:
+      - Geofencing
+  /geofences/check:
+    post:
+      consumes:
+      - application/json
+      description: Memeriksa apakah koordinat pengguna berada di dalam geofence aktif
+        atau di sekitarnya, serta mencatat event masuk jika pengguna login
+      parameters:
+      - description: Koordinat pengguna saat ini
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/internal_handlers.CheckGeofenceRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Baca & cek posisi terhadap Geofence
+      tags:
+      - Geofencing
+  /geofences/events/me:
+    get:
+      description: Menampilkan riwayat pembacaan geofence (masuk area) untuk pengguna
+        yang sedang login
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Riwayat event Geofence saya
+      tags:
+      - Geofencing
+  /owner/geofences:
+    post:
+      consumes:
+      - application/json
+      description: Membuat batas geofence bertipe circle (radius_meters) atau polygon
+        (polygon_coords)
+      parameters:
+      - description: Data geofence
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/internal_handlers.GeofenceRequest'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "403":
+          description: Forbidden
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Buat Geofence baru (Owner / Admin)
+      tags:
+      - Geofencing
+  /owner/geofences/{id}:
+    delete:
+      description: Menghapus data geofence berdasarkan ID
+      parameters:
+      - description: ID Geofence
+        in: path
+        name: id
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "403":
+          description: Forbidden
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Hapus Geofence (Owner / Admin)
+      tags:
+      - Geofencing
+    put:
+      consumes:
+      - application/json
+      description: Memperbarui konfigurasi geofence
+      parameters:
+      - description: ID Geofence
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: Data geofence
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/internal_handlers.GeofenceRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "403":
+          description: Forbidden
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "404":
+          description: Not Found
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Perbarui Geofence (Owner / Admin)
+      tags:
+      - Geofencing
+securityDefinitions:
+  BearerAuth:
+    description: 'Masukkan JWT dengan format: Bearer <token>'
+    in: header
+    name: Authorization
+    type: apiKey
+swagger: "2.0"

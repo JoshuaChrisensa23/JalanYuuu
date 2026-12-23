@@ -1,0 +1,657 @@
+basePath: /api/v1
+definitions:
+  internal_handlers.BulkOfferingsRequest:
+    properties:
+      items:
+        items:
+          $ref: '#/definitions/internal_handlers.OfferingRequest'
+        minItems: 1
+        type: array
+    required:
+    - items
+    type: object
+  internal_handlers.CreateOwnerDestinationRequest:
+    properties:
+      address:
+        example: Jl. Raya Puncak No. 45
+        type: string
+      category_id:
+        example: 1
+        type: integer
+      city:
+        example: Bogor
+        type: string
+      current_condition:
+        example: Cerah, parkir tersedia
+        type: string
+      description:
+        example: Kafe dengan pemandangan gunung
+        type: string
+      latitude:
+        example: -6.7024
+        type: number
+      longitude:
+        example: 106.9951
+        type: number
+      name:
+        example: Kopi Senja Lereng
+        maxLength: 160
+        minLength: 3
+        type: string
+      operational_hours:
+        example: 08:00 - 22:00
+        type: string
+      ticket_price:
+        example: Gratis (Min. order Rp 25.000)
+        type: string
+    required:
+    - address
+    - category_id
+    - city
+    - latitude
+    - longitude
+    - name
+    type: object
+  internal_handlers.OfferingRequest:
+    properties:
+      attributes:
+        $ref: '#/definitions/models.JSONMap'
+      category_group:
+        example: Makanan Utama
+        type: string
+      description:
+        example: Disajikan dengan telur mata sapi, sate ayam, dan kerupuk
+        type: string
+      image_url:
+        example: https://cdn.jalanyuu.id/menu/nasgor.jpg
+        type: string
+      is_available:
+        example: true
+        type: boolean
+      name:
+        example: Nasi Goreng Kampung
+        maxLength: 160
+        minLength: 2
+        type: string
+      offering_type:
+        example: menu_item
+        type: string
+      price:
+        example: 45000
+        minimum: 0
+        type: number
+      price_unit:
+        example: porsi
+        type: string
+      sort_order:
+        example: 1
+        type: integer
+    required:
+    - name
+    type: object
+  internal_handlers.UpdateConditionRequest:
+    properties:
+      current_condition:
+        example: Ramai lancar, cuaca cerah
+        minLength: 3
+        type: string
+      is_open:
+        type: boolean
+    required:
+    - current_condition
+    type: object
+  internal_handlers.UpdateOfferingRequest:
+    properties:
+      attributes:
+        $ref: '#/definitions/models.JSONMap'
+      category_group:
+        type: string
+      description:
+        type: string
+      image_url:
+        type: string
+      is_available:
+        type: boolean
+      name:
+        type: string
+      offering_type:
+        type: string
+      price:
+        type: number
+      price_unit:
+        type: string
+      sort_order:
+        type: integer
+    type: object
+  internal_handlers.UpdateOwnerDestinationRequest:
+    properties:
+      address:
+        type: string
+      category_id:
+        type: integer
+      city:
+        type: string
+      current_condition:
+        type: string
+      description:
+        type: string
+      is_open:
+        type: boolean
+      latitude:
+        type: number
+      longitude:
+        type: number
+      name:
+        type: string
+      operational_hours:
+        type: string
+      ticket_price:
+        type: string
+    type: object
+  models.JSONMap:
+    additionalProperties: true
+    type: object
+  utils.APIResponse:
+    properties:
+      data: {}
+      error:
+        type: string
+      message:
+        type: string
+      success:
+        type: boolean
+    type: object
+info:
+  contact: {}
+  description: Layanan Live Time Maps, pencarian destinasi, Top 5 Rating, Top 10 Rekomendasi,
+    Detail, serta menu makanan restoran, level kamar hotel, dan level tiket tempat
+    hiburan.
+  title: JalanYuuu Destination & Offerings Service API
+  version: "1.0"
+paths:
+  /categories:
+    get:
+      description: Mengambil seluruh kategori wisata beserta icon lokasi disesuaikan
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      summary: Daftar kategori destinasi
+      tags:
+      - Destinations
+  /categories/{slug}/offering-schema:
+    get:
+      description: Mengembalikan template/panduan field untuk kategori tertentu (menu_item
+        untuk restoran/cafe, room_tier untuk hotel, ticket_tier untuk wisata/hiburan)
+      parameters:
+      - description: Slug kategori (mis. restoran, hotel, keluarga, alam)
+        in: path
+        name: slug
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      summary: Skema offering berdasarkan kategori
+      tags:
+      - Offerings
+  /destinations:
+    get:
+      description: Mencari destinasi berdasarkan kata kunci, kategori, kota, jarak
+        maksimal, rating minimal, dan status buka
+      parameters:
+      - description: Kata kunci nama/deskripsi/alamat
+        in: query
+        name: q
+        type: string
+      - description: Filter ID kategori
+        in: query
+        name: category_id
+        type: integer
+      - description: Filter kota
+        in: query
+        name: city
+        type: string
+      - description: Rating minimal (1-5)
+        in: query
+        name: min_rating
+        type: number
+      - description: Jarak maksimal dari pengguna (km)
+        in: query
+        name: max_distance_km
+        type: number
+      - description: Filter sedang buka (true/false)
+        in: query
+        name: is_open
+        type: boolean
+      - description: Latitude pengguna
+        in: query
+        name: lat
+        type: number
+      - description: Longitude pengguna
+        in: query
+        name: lng
+        type: number
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      summary: Pencarian Terupdate & Penyaring (UC-03)
+      tags:
+      - Destinations
+  /destinations/{id}:
+    get:
+      description: Menampilkan detail lengkap destinasi, estimasi jarak/waktu, kondisi
+        terkini, ulasan, dan Gallery Wisata berprioritas
+      parameters:
+      - description: ID Destinasi
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: Latitude pengguna
+        in: query
+        name: lat
+        type: number
+      - description: Longitude pengguna
+        in: query
+        name: lng
+        type: number
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "404":
+          description: Not Found
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      summary: Detail, Galeri & Kondisi Destinasi (UC-05)
+      tags:
+      - Destinations
+  /destinations/{id}/condition:
+    patch:
+      consumes:
+      - application/json
+      description: Memperbarui kondisi lapangan & status buka destinasi dengan stempel
+        waktu konfirmasi terakhir
+      parameters:
+      - description: ID Destinasi
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: Kondisi terkini
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/internal_handlers.UpdateConditionRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "403":
+          description: Forbidden
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Konfirmasi kondisi terkini destinasi (Owner / Guider+)
+      tags:
+      - Owner
+  /destinations/{id}/offerings:
+    get:
+      description: Mengambil daftar menu makanan (restoran/cafe), level kamar (hotel),
+        atau level tiket/wahana (tempat hiburan/wisata) milik suatu destinasi
+      parameters:
+      - description: ID Destinasi
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: Filter tipe (menu_item, room_tier, ticket_tier, package, facility)
+        in: query
+        name: offering_type
+        type: string
+      - description: Filter sub-kategori (mis. Makanan Utama, Deluxe, Tiket VIP)
+        in: query
+        name: category_group
+        type: string
+      - description: Filter ketersediaan (true/false)
+        in: query
+        name: is_available
+        type: boolean
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "404":
+          description: Not Found
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      summary: Daftar menu, level kamar, atau level tiket destinasi
+      tags:
+      - Offerings
+  /destinations/recommendations:
+    get:
+      description: Mengurutkan 10 destinasi terbaik berdasarkan preferensi minat pengguna
+        (jika login), kualitas ulasan, dan kedekatan jarak
+      parameters:
+      - description: Latitude pengguna
+        in: query
+        name: lat
+        type: number
+      - description: Longitude pengguna
+        in: query
+        name: lng
+        type: number
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Top 10 Rekomendasi Tersesuaikan (UC-04)
+      tags:
+      - Destinations
+  /destinations/top-rating:
+    get:
+      description: Menampilkan 5 destinasi dengan penilaian tertinggi di area sekitar
+        pengguna
+      parameters:
+      - description: Latitude pengguna
+        in: query
+        name: lat
+        type: number
+      - description: Longitude pengguna
+        in: query
+        name: lng
+        type: number
+      - default: 50
+        description: Radius area sekitar (km)
+        in: query
+        name: radius_km
+        type: number
+      - description: Filter kategori opsional
+        in: query
+        name: category_id
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      summary: Top 5 Rating Destinasi (UC-04)
+      tags:
+      - Destinations
+  /maps/nearby:
+    get:
+      description: Menampilkan pin destinasi di sekitar koordinat pengguna beserta
+        jarak tempuh, perkiraan waktu, dan icon kategori
+      parameters:
+      - default: -6.2088
+        description: Latitude pengguna
+        in: query
+        name: lat
+        type: number
+      - default: 106.8456
+        description: Longitude pengguna
+        in: query
+        name: lng
+        type: number
+      - default: 25
+        description: Radius pencarian (km)
+        in: query
+        name: radius_km
+        type: number
+      - description: Filter ID kategori
+        in: query
+        name: category_id
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      summary: Jelajah Live Time Maps (UC-02)
+      tags:
+      - Maps
+  /owner/destinations:
+    post:
+      consumes:
+      - application/json
+      description: Owner terverifikasi menambahkan destinasi baru (status awal pending
+        persetujuan Admin)
+      parameters:
+      - description: Data destinasi baru
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/internal_handlers.CreateOwnerDestinationRequest'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Owner tambah destinasi baru (UC-13)
+      tags:
+      - Owner
+  /owner/destinations/{id}:
+    put:
+      consumes:
+      - application/json
+      description: Memperbarui informasi destinasi milik Owner. Ditolak (403) jika
+        destinasi bukan milik Owner tersebut.
+      parameters:
+      - description: ID Destinasi
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: Data pembaruan
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/internal_handlers.UpdateOwnerDestinationRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "403":
+          description: Forbidden
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Owner perbarui data destinasi miliknya (UC-13)
+      tags:
+      - Owner
+  /owner/destinations/{id}/offerings:
+    post:
+      consumes:
+      - application/json
+      description: Menambahkan item penawaran pada destinasi sesuai kategorinya. Jika
+        offering_type dikosongkan, otomatis disesuaikan dengan kategori destinasi.
+      parameters:
+      - description: ID Destinasi
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: Data menu / level kamar / level tiket
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/internal_handlers.OfferingRequest'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "403":
+          description: Forbidden
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Tambah menu / level kamar / level tiket (Owner / Admin)
+      tags:
+      - Offerings
+  /owner/destinations/{id}/offerings/{offeringId}:
+    delete:
+      description: Menghapus item penawaran dari destinasi milik Owner
+      parameters:
+      - description: ID Destinasi
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: ID Offering
+        in: path
+        name: offeringId
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "403":
+          description: Forbidden
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Hapus menu / level kamar / level tiket (Owner / Admin)
+      tags:
+      - Offerings
+    put:
+      consumes:
+      - application/json
+      description: Memperbarui item penawaran milik destinasi Owner terkait
+      parameters:
+      - description: ID Destinasi
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: ID Offering
+        in: path
+        name: offeringId
+        required: true
+        type: integer
+      - description: Data pembaruan
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/internal_handlers.UpdateOfferingRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "403":
+          description: Forbidden
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "404":
+          description: Not Found
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Perbarui menu / level kamar / level tiket (Owner / Admin)
+      tags:
+      - Offerings
+  /owner/destinations/{id}/offerings/bulk:
+    post:
+      consumes:
+      - application/json
+      description: Menambahkan beberapa item sekaligus (misalnya seluruh daftar menu
+        restoran atau semua tipe kamar hotel) dalam satu transaksi
+      parameters:
+      - description: ID Destinasi
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: Daftar item penawaran
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/internal_handlers.BulkOfferingsRequest'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "403":
+          description: Forbidden
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Tambah banyak menu / level kamar / level tiket sekaligus (Owner / Admin)
+      tags:
+      - Offerings
+securityDefinitions:
+  BearerAuth:
+    description: 'Masukkan JWT dengan format: Bearer <token>'
+    in: header
+    name: Authorization
+    type: apiKey
+swagger: "2.0"

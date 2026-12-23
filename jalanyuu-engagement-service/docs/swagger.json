@@ -1,0 +1,610 @@
+{
+    "swagger": "2.0",
+    "info": {
+        "description": "Layanan aktivitas pengguna: Simpan Destinasi (Looker+), Ulasan \u0026 Balasan Owner, Gallery Wisata (MongoDB), Riwayat Perjalanan (Guider/Traveler), Auto-Leveling (UC-09), dan Laporan.",
+        "title": "JalanYuuu Engagement Service API",
+        "contact": {},
+        "version": "1.0"
+    },
+    "basePath": "/api/v1",
+    "paths": {
+        "/destinations/{id}/gallery": {
+            "get": {
+                "description": "Mengambil foto destinasi dengan urutan prioritas: foto resmi Owner -\u003e kontributor level tinggi -\u003e pengunjung lainnya",
+                "produces": [
+                    "application/json"
+                ],
+                "tags": [
+                    "Gallery"
+                ],
+                "summary": "Lihat Gallery Wisata",
+                "parameters": [
+                    {
+                        "type": "integer",
+                        "description": "ID Destinasi",
+                        "name": "id",
+                        "in": "path",
+                        "required": true
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "schema": {
+                            "$ref": "#/definitions/utils.APIResponse"
+                        }
+                    }
+                }
+            },
+            "post": {
+                "security": [
+                    {
+                        "BearerAuth": []
+                    }
+                ],
+                "description": "Menambahkan foto ke Gallery Wisata (MongoDB). Foto resmi Owner \u0026 kontributor level tinggi diprioritaskan.",
+                "consumes": [
+                    "application/json"
+                ],
+                "produces": [
+                    "application/json"
+                ],
+                "tags": [
+                    "Gallery"
+                ],
+                "summary": "Unggah foto ke Gallery Wisata (UC-07)",
+                "parameters": [
+                    {
+                        "type": "integer",
+                        "description": "ID Destinasi",
+                        "name": "id",
+                        "in": "path",
+                        "required": true
+                    },
+                    {
+                        "description": "Data foto",
+                        "name": "body",
+                        "in": "body",
+                        "required": true,
+                        "schema": {
+                            "$ref": "#/definitions/internal_handlers.UploadPhotoRequest"
+                        }
+                    }
+                ],
+                "responses": {
+                    "201": {
+                        "description": "Created",
+                        "schema": {
+                            "$ref": "#/definitions/utils.APIResponse"
+                        }
+                    },
+                    "400": {
+                        "description": "Bad Request",
+                        "schema": {
+                            "$ref": "#/definitions/utils.APIResponse"
+                        }
+                    }
+                }
+            }
+        },
+        "/destinations/{id}/reviews": {
+            "post": {
+                "security": [
+                    {
+                        "BearerAuth": []
+                    }
+                ],
+                "description": "Memberi rating (1-5) dan menulis ulasan destinasi. Memperbarui rata-rata rating dan memicu pembaruan level otomatis.",
+                "consumes": [
+                    "application/json"
+                ],
+                "produces": [
+                    "application/json"
+                ],
+                "tags": [
+                    "User Activity"
+                ],
+                "summary": "Tulis ulasan destinasi (UC-07)",
+                "parameters": [
+                    {
+                        "type": "integer",
+                        "description": "ID Destinasi",
+                        "name": "id",
+                        "in": "path",
+                        "required": true
+                    },
+                    {
+                        "description": "Isi ulasan",
+                        "name": "body",
+                        "in": "body",
+                        "required": true,
+                        "schema": {
+                            "$ref": "#/definitions/internal_handlers.CreateReviewRequest"
+                        }
+                    }
+                ],
+                "responses": {
+                    "201": {
+                        "description": "Created",
+                        "schema": {
+                            "$ref": "#/definitions/utils.APIResponse"
+                        }
+                    },
+                    "400": {
+                        "description": "Bad Request",
+                        "schema": {
+                            "$ref": "#/definitions/utils.APIResponse"
+                        }
+                    }
+                }
+            }
+        },
+        "/owner/reviews/{id}/reply": {
+            "post": {
+                "security": [
+                    {
+                        "BearerAuth": []
+                    }
+                ],
+                "description": "Owner membalas ulasan pengunjung pada destinasi miliknya sendiri",
+                "consumes": [
+                    "application/json"
+                ],
+                "produces": [
+                    "application/json"
+                ],
+                "tags": [
+                    "Owner"
+                ],
+                "summary": "Owner balas ulasan destinasi",
+                "parameters": [
+                    {
+                        "type": "integer",
+                        "description": "ID Ulasan",
+                        "name": "id",
+                        "in": "path",
+                        "required": true
+                    },
+                    {
+                        "description": "Balasan Owner",
+                        "name": "body",
+                        "in": "body",
+                        "required": true,
+                        "schema": {
+                            "$ref": "#/definitions/internal_handlers.ReplyReviewRequest"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "schema": {
+                            "$ref": "#/definitions/utils.APIResponse"
+                        }
+                    },
+                    "403": {
+                        "description": "Forbidden",
+                        "schema": {
+                            "$ref": "#/definitions/utils.APIResponse"
+                        }
+                    }
+                }
+            }
+        },
+        "/reports": {
+            "post": {
+                "security": [
+                    {
+                        "BearerAuth": []
+                    }
+                ],
+                "description": "Mengirim laporan moderasi untuk ulasan atau foto yang melanggar ketentuan",
+                "consumes": [
+                    "application/json"
+                ],
+                "produces": [
+                    "application/json"
+                ],
+                "tags": [
+                    "User Activity"
+                ],
+                "summary": "Laporkan ulasan atau foto",
+                "parameters": [
+                    {
+                        "description": "Detail laporan",
+                        "name": "body",
+                        "in": "body",
+                        "required": true,
+                        "schema": {
+                            "$ref": "#/definitions/internal_handlers.CreateReportRequest"
+                        }
+                    }
+                ],
+                "responses": {
+                    "201": {
+                        "description": "Created",
+                        "schema": {
+                            "$ref": "#/definitions/utils.APIResponse"
+                        }
+                    }
+                }
+            }
+        },
+        "/saved-destinations": {
+            "get": {
+                "security": [
+                    {
+                        "BearerAuth": []
+                    }
+                ],
+                "description": "Menampilkan daftar destinasi yang disimpan pengguna",
+                "produces": [
+                    "application/json"
+                ],
+                "tags": [
+                    "User Activity"
+                ],
+                "summary": "Daftar destinasi tersimpan",
+                "parameters": [
+                    {
+                        "type": "string",
+                        "description": "Filter nama folder",
+                        "name": "folder_name",
+                        "in": "query"
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "schema": {
+                            "$ref": "#/definitions/utils.APIResponse"
+                        }
+                    }
+                }
+            },
+            "post": {
+                "security": [
+                    {
+                        "BearerAuth": []
+                    }
+                ],
+                "description": "Menyimpan destinasi ke daftar pribadi. Pengelompokan folder khusus tersedia mulai level Looker (\u003e= 2). Memicu pembaruan level otomatis.",
+                "consumes": [
+                    "application/json"
+                ],
+                "produces": [
+                    "application/json"
+                ],
+                "tags": [
+                    "User Activity"
+                ],
+                "summary": "Simpan destinasi (UC-06)",
+                "parameters": [
+                    {
+                        "description": "Data simpan destinasi",
+                        "name": "body",
+                        "in": "body",
+                        "required": true,
+                        "schema": {
+                            "$ref": "#/definitions/internal_handlers.SaveDestinationRequest"
+                        }
+                    }
+                ],
+                "responses": {
+                    "201": {
+                        "description": "Created",
+                        "schema": {
+                            "$ref": "#/definitions/utils.APIResponse"
+                        }
+                    },
+                    "400": {
+                        "description": "Bad Request",
+                        "schema": {
+                            "$ref": "#/definitions/utils.APIResponse"
+                        }
+                    }
+                }
+            }
+        },
+        "/saved-destinations/{destinationId}": {
+            "delete": {
+                "security": [
+                    {
+                        "BearerAuth": []
+                    }
+                ],
+                "description": "Menghapus destinasi dari daftar simpan pribadi",
+                "produces": [
+                    "application/json"
+                ],
+                "tags": [
+                    "User Activity"
+                ],
+                "summary": "Hapus destinasi tersimpan",
+                "parameters": [
+                    {
+                        "type": "integer",
+                        "description": "ID Destinasi",
+                        "name": "destinationId",
+                        "in": "path",
+                        "required": true
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "schema": {
+                            "$ref": "#/definitions/utils.APIResponse"
+                        }
+                    }
+                }
+            }
+        },
+        "/trips": {
+            "get": {
+                "security": [
+                    {
+                        "BearerAuth": []
+                    }
+                ],
+                "description": "Menampilkan daftar perjalanan pengguna untuk tracking progres Guider dan Traveler",
+                "produces": [
+                    "application/json"
+                ],
+                "tags": [
+                    "Trips"
+                ],
+                "summary": "Riwayat perjalanan saya",
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "schema": {
+                            "$ref": "#/definitions/utils.APIResponse"
+                        }
+                    }
+                }
+            }
+        },
+        "/trips/start": {
+            "post": {
+                "security": [
+                    {
+                        "BearerAuth": []
+                    }
+                ],
+                "description": "Memulai catatan perjalanan dengan estimasi jarak dan waktu tempuh",
+                "consumes": [
+                    "application/json"
+                ],
+                "produces": [
+                    "application/json"
+                ],
+                "tags": [
+                    "Trips"
+                ],
+                "summary": "Mulai perjalanan menuju destinasi (UC-08)",
+                "parameters": [
+                    {
+                        "description": "Koordinat awal \u0026 tujuan",
+                        "name": "body",
+                        "in": "body",
+                        "required": true,
+                        "schema": {
+                            "$ref": "#/definitions/internal_handlers.StartTripRequest"
+                        }
+                    }
+                ],
+                "responses": {
+                    "201": {
+                        "description": "Created",
+                        "schema": {
+                            "$ref": "#/definitions/utils.APIResponse"
+                        }
+                    }
+                }
+            }
+        },
+        "/trips/{id}/complete": {
+            "post": {
+                "security": [
+                    {
+                        "BearerAuth": []
+                    }
+                ],
+                "description": "Menyelesaikan perjalanan, menghitung jarak tempuh final, dan memperbarui level pengguna otomatis (Guider/Traveler)",
+                "consumes": [
+                    "application/json"
+                ],
+                "produces": [
+                    "application/json"
+                ],
+                "tags": [
+                    "Trips"
+                ],
+                "summary": "Selesaikan perjalanan (UC-08 \u0026 UC-09)",
+                "parameters": [
+                    {
+                        "type": "integer",
+                        "description": "ID Perjalanan",
+                        "name": "id",
+                        "in": "path",
+                        "required": true
+                    },
+                    {
+                        "description": "Koordinat tiba",
+                        "name": "body",
+                        "in": "body",
+                        "required": true,
+                        "schema": {
+                            "$ref": "#/definitions/internal_handlers.CompleteTripRequest"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "schema": {
+                            "$ref": "#/definitions/utils.APIResponse"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "definitions": {
+        "internal_handlers.CompleteTripRequest": {
+            "type": "object",
+            "required": [
+                "current_lat",
+                "current_lng"
+            ],
+            "properties": {
+                "current_lat": {
+                    "type": "number",
+                    "example": -6.9175
+                },
+                "current_lng": {
+                    "type": "number",
+                    "example": 107.6191
+                }
+            }
+        },
+        "internal_handlers.CreateReportRequest": {
+            "type": "object",
+            "required": [
+                "reason",
+                "target_id",
+                "target_type"
+            ],
+            "properties": {
+                "reason": {
+                    "type": "string",
+                    "minLength": 5,
+                    "example": "Mengandung spam atau kata tidak pantas"
+                },
+                "target_id": {
+                    "type": "string",
+                    "example": "12"
+                },
+                "target_type": {
+                    "type": "string",
+                    "enum": [
+                        "review",
+                        "photo"
+                    ],
+                    "example": "review"
+                }
+            }
+        },
+        "internal_handlers.CreateReviewRequest": {
+            "type": "object",
+            "required": [
+                "comment",
+                "rating"
+            ],
+            "properties": {
+                "comment": {
+                    "type": "string",
+                    "minLength": 5,
+                    "example": "Pemandangan sangat indah dan bersih!"
+                },
+                "rating": {
+                    "type": "integer",
+                    "maximum": 5,
+                    "minimum": 1,
+                    "example": 5
+                }
+            }
+        },
+        "internal_handlers.ReplyReviewRequest": {
+            "type": "object",
+            "required": [
+                "reply"
+            ],
+            "properties": {
+                "reply": {
+                    "type": "string",
+                    "minLength": 2,
+                    "example": "Terima kasih atas kunjungannya!"
+                }
+            }
+        },
+        "internal_handlers.SaveDestinationRequest": {
+            "type": "object",
+            "required": [
+                "destination_id"
+            ],
+            "properties": {
+                "destination_id": {
+                    "type": "integer",
+                    "example": 1
+                },
+                "folder_name": {
+                    "type": "string",
+                    "example": "Liburan Keluarga"
+                }
+            }
+        },
+        "internal_handlers.StartTripRequest": {
+            "type": "object",
+            "required": [
+                "destination_id",
+                "start_lat",
+                "start_lng"
+            ],
+            "properties": {
+                "destination_id": {
+                    "type": "integer",
+                    "example": 1
+                },
+                "start_lat": {
+                    "type": "number",
+                    "example": -6.2088
+                },
+                "start_lng": {
+                    "type": "number",
+                    "example": 106.8456
+                }
+            }
+        },
+        "internal_handlers.UploadPhotoRequest": {
+            "type": "object",
+            "required": [
+                "url"
+            ],
+            "properties": {
+                "caption": {
+                    "type": "string",
+                    "example": "Pemandangan matahari terbit"
+                },
+                "url": {
+                    "type": "string",
+                    "example": "https://cdn.jalanyuu.id/photos/sample.jpg"
+                }
+            }
+        },
+        "utils.APIResponse": {
+            "type": "object",
+            "properties": {
+                "data": {},
+                "error": {
+                    "type": "string"
+                },
+                "message": {
+                    "type": "string"
+                },
+                "success": {
+                    "type": "boolean"
+                }
+            }
+        }
+    },
+    "securityDefinitions": {
+        "BearerAuth": {
+            "description": "Masukkan JWT dengan format: Bearer \u003ctoken\u003e",
+            "type": "apiKey",
+            "name": "Authorization",
+            "in": "header"
+        }
+    }
+}

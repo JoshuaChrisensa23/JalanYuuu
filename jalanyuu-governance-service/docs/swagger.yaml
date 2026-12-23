@@ -1,0 +1,375 @@
+basePath: /api/v1
+definitions:
+  internal_handlers.CategoryRequest:
+    properties:
+      description:
+        example: Wisata kebun dan pertanian
+        type: string
+      icon_key:
+        example: pin-agro
+        type: string
+      icon_url:
+        example: /assets/icons/agro.svg
+        type: string
+      name:
+        example: Agrowisata
+        type: string
+      slug:
+        example: agrowisata
+        type: string
+    required:
+    - icon_key
+    - name
+    - slug
+    type: object
+  internal_handlers.ResolveReportRequest:
+    properties:
+      hide_target:
+        example: true
+        type: boolean
+      status:
+        enum:
+        - resolved
+        - dismissed
+        example: resolved
+        type: string
+    required:
+    - status
+    type: object
+  internal_handlers.ReviewClaimRequest:
+    properties:
+      admin_notes:
+        example: Bukti izin usaha valid dan terverifikasi
+        type: string
+      status:
+        enum:
+        - approved
+        - rejected
+        example: approved
+        type: string
+    required:
+    - status
+    type: object
+  internal_handlers.SubmitOwnerClaimRequest:
+    properties:
+      claim_type:
+        enum:
+        - claim_existing
+        - register_new
+        example: claim_existing
+        type: string
+      destination_id:
+        example: 1
+        type: integer
+      proof_doc_url:
+        example: https://storage.jalanyuu.id/private/proof-123.pdf
+        type: string
+      proof_notes:
+        example: Surat izin usaha pariwisata dan foto lokasi
+        type: string
+      proposed_address:
+        example: Jl. Pantai Selatan No. 10
+        type: string
+      proposed_category_id:
+        example: 1
+        type: integer
+      proposed_city:
+        example: Yogyakarta
+        type: string
+      proposed_lat:
+        example: -8.0123
+        type: number
+      proposed_lng:
+        example: 110.3456
+        type: number
+      proposed_name:
+        example: Pantai Indah Nusantara
+        type: string
+    required:
+    - claim_type
+    - proof_doc_url
+    type: object
+  internal_handlers.UpdateDestStatusRequest:
+    properties:
+      status:
+        enum:
+        - approved
+        - rejected
+        - pending
+        example: approved
+        type: string
+    required:
+    - status
+    type: object
+  utils.APIResponse:
+    properties:
+      data: {}
+      error:
+        type: string
+      message:
+        type: string
+      success:
+        type: boolean
+    type: object
+info:
+  contact: {}
+  description: Layanan pengajuan & verifikasi klaim Owner (UC-11/12), moderasi destinasi
+    & laporan ulasan/foto, serta pengelolaan kategori & ikon (UC-10).
+  title: JalanYuuu Governance & Admin Service API
+  version: "1.0"
+paths:
+  /admin/categories:
+    post:
+      consumes:
+      - application/json
+      description: Menambahkan kategori destinasi baru beserta key/URL ikon peta
+      parameters:
+      - description: Data kategori
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/internal_handlers.CategoryRequest'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Tambah kategori & ikon lokasi (Admin - UC-10)
+      tags:
+      - Admin
+  /admin/categories/{id}:
+    delete:
+      description: Menghapus kategori destinasi berdasarkan ID
+      parameters:
+      - description: ID Kategori
+        in: path
+        name: id
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Hapus kategori (Admin - UC-10)
+      tags:
+      - Admin
+    put:
+      consumes:
+      - application/json
+      description: Memperbarui nama, slug, atau ikon kategori destinasi
+      parameters:
+      - description: ID Kategori
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: Data kategori
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/internal_handlers.CategoryRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Perbarui kategori & ikon lokasi (Admin - UC-10)
+      tags:
+      - Admin
+  /admin/destinations/{id}/status:
+    patch:
+      consumes:
+      - application/json
+      description: Mengubah status moderasi destinasi (approved/rejected/pending)
+      parameters:
+      - description: ID Destinasi
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: Status baru
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/internal_handlers.UpdateDestStatusRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Setujui atau tolak destinasi (Admin - UC-10)
+      tags:
+      - Admin
+  /admin/owner-claims:
+    get:
+      description: Melihat pengajuan bukti kepemilikan Owner yang bersifat rahasia
+        (khusus Admin)
+      parameters:
+      - description: Filter status (pending/approved/rejected)
+        in: query
+        name: status
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Daftar pengajuan klaim Owner (Admin - UC-12)
+      tags:
+      - Admin
+  /admin/owner-claims/{id}:
+    patch:
+      consumes:
+      - application/json
+      description: Menyetujui atau menolak pengajuan Owner. Jika disetujui, peran
+        pengguna menjadi owner dan destinasi tertaut ke pemiliknya.
+      parameters:
+      - description: ID Pengajuan
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: Keputusan Admin
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/internal_handlers.ReviewClaimRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Verifikasi bukti klaim Owner (Admin - UC-12)
+      tags:
+      - Admin
+  /admin/reports:
+    get:
+      description: Menampilkan laporan moderasi dari pengguna
+      parameters:
+      - description: Filter status (pending/resolved/dismissed)
+        in: query
+        name: status
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Daftar laporan ulasan/foto (Admin - UC-10)
+      tags:
+      - Admin
+  /admin/reports/{id}:
+    patch:
+      consumes:
+      - application/json
+      description: Menyelesaikan atau menolak laporan serta menyembunyikan ulasan/foto
+        jika melanggar
+      parameters:
+      - description: ID Laporan
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: Keputusan moderasi
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/internal_handlers.ResolveReportRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Tindak lanjuti laporan (Admin - UC-10)
+      tags:
+      - Admin
+  /owner-claims:
+    post:
+      consumes:
+      - application/json
+      description: Pengguna terdaftar mengajukan klaim destinasi yang ada atau mendaftarkan
+        destinasi baru dengan bukti kepemilikan rahasia
+      parameters:
+      - description: Data pengajuan klaim Owner
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/internal_handlers.SubmitOwnerClaimRequest'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Ajukan klaim atau pendaftaran Owner (UC-11)
+      tags:
+      - Owner Claims
+  /owner-claims/me:
+    get:
+      description: Melihat riwayat dan status pengajuan klaim Owner milik pengguna
+        yang sedang login
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Status pengajuan klaim Owner saya
+      tags:
+      - Owner Claims
+securityDefinitions:
+  BearerAuth:
+    description: 'Masukkan JWT dengan format: Bearer <token>'
+    in: header
+    name: Authorization
+    type: apiKey
+swagger: "2.0"

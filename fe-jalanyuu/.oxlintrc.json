@@ -1,0 +1,14 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["react", "nextjs", "typescript"],
+  "env": {
+    "browser": true,
+    "node": true
+  },
+  "ignorePatterns": [".next/**", "node_modules/**", "public/sw.js", "public/maplibre-gl-worker.mjs"],
+  "rules": {
+    "react/react-in-jsx-scope": "off",
+    "nextjs/no-img-element": "warn",
+    "nextjs/no-page-custom-font": "off"
+  }
+}

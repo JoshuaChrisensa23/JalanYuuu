@@ -1,0 +1,405 @@
+basePath: /api/v1
+definitions:
+  internal_handlers.CompleteTripRequest:
+    properties:
+      current_lat:
+        example: -6.9175
+        type: number
+      current_lng:
+        example: 107.6191
+        type: number
+    required:
+    - current_lat
+    - current_lng
+    type: object
+  internal_handlers.CreateReportRequest:
+    properties:
+      reason:
+        example: Mengandung spam atau kata tidak pantas
+        minLength: 5
+        type: string
+      target_id:
+        example: "12"
+        type: string
+      target_type:
+        enum:
+        - review
+        - photo
+        example: review
+        type: string
+    required:
+    - reason
+    - target_id
+    - target_type
+    type: object
+  internal_handlers.CreateReviewRequest:
+    properties:
+      comment:
+        example: Pemandangan sangat indah dan bersih!
+        minLength: 5
+        type: string
+      rating:
+        example: 5
+        maximum: 5
+        minimum: 1
+        type: integer
+    required:
+    - comment
+    - rating
+    type: object
+  internal_handlers.ReplyReviewRequest:
+    properties:
+      reply:
+        example: Terima kasih atas kunjungannya!
+        minLength: 2
+        type: string
+    required:
+    - reply
+    type: object
+  internal_handlers.SaveDestinationRequest:
+    properties:
+      destination_id:
+        example: 1
+        type: integer
+      folder_name:
+        example: Liburan Keluarga
+        type: string
+    required:
+    - destination_id
+    type: object
+  internal_handlers.StartTripRequest:
+    properties:
+      destination_id:
+        example: 1
+        type: integer
+      start_lat:
+        example: -6.2088
+        type: number
+      start_lng:
+        example: 106.8456
+        type: number
+    required:
+    - destination_id
+    - start_lat
+    - start_lng
+    type: object
+  internal_handlers.UploadPhotoRequest:
+    properties:
+      caption:
+        example: Pemandangan matahari terbit
+        type: string
+      url:
+        example: https://cdn.jalanyuu.id/photos/sample.jpg
+        type: string
+    required:
+    - url
+    type: object
+  utils.APIResponse:
+    properties:
+      data: {}
+      error:
+        type: string
+      message:
+        type: string
+      success:
+        type: boolean
+    type: object
+info:
+  contact: {}
+  description: 'Layanan aktivitas pengguna: Simpan Destinasi (Looker+), Ulasan & Balasan
+    Owner, Gallery Wisata (MongoDB), Riwayat Perjalanan (Guider/Traveler), Auto-Leveling
+    (UC-09), dan Laporan.'
+  title: JalanYuuu Engagement Service API
+  version: "1.0"
+paths:
+  /destinations/{id}/gallery:
+    get:
+      description: 'Mengambil foto destinasi dengan urutan prioritas: foto resmi Owner
+        -> kontributor level tinggi -> pengunjung lainnya'
+      parameters:
+      - description: ID Destinasi
+        in: path
+        name: id
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      summary: Lihat Gallery Wisata
+      tags:
+      - Gallery
+    post:
+      consumes:
+      - application/json
+      description: Menambahkan foto ke Gallery Wisata (MongoDB). Foto resmi Owner
+        & kontributor level tinggi diprioritaskan.
+      parameters:
+      - description: ID Destinasi
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: Data foto
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/internal_handlers.UploadPhotoRequest'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Unggah foto ke Gallery Wisata (UC-07)
+      tags:
+      - Gallery
+  /destinations/{id}/reviews:
+    post:
+      consumes:
+      - application/json
+      description: Memberi rating (1-5) dan menulis ulasan destinasi. Memperbarui
+        rata-rata rating dan memicu pembaruan level otomatis.
+      parameters:
+      - description: ID Destinasi
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: Isi ulasan
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/internal_handlers.CreateReviewRequest'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Tulis ulasan destinasi (UC-07)
+      tags:
+      - User Activity
+  /owner/reviews/{id}/reply:
+    post:
+      consumes:
+      - application/json
+      description: Owner membalas ulasan pengunjung pada destinasi miliknya sendiri
+      parameters:
+      - description: ID Ulasan
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: Balasan Owner
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/internal_handlers.ReplyReviewRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "403":
+          description: Forbidden
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Owner balas ulasan destinasi
+      tags:
+      - Owner
+  /reports:
+    post:
+      consumes:
+      - application/json
+      description: Mengirim laporan moderasi untuk ulasan atau foto yang melanggar
+        ketentuan
+      parameters:
+      - description: Detail laporan
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/internal_handlers.CreateReportRequest'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Laporkan ulasan atau foto
+      tags:
+      - User Activity
+  /saved-destinations:
+    get:
+      description: Menampilkan daftar destinasi yang disimpan pengguna
+      parameters:
+      - description: Filter nama folder
+        in: query
+        name: folder_name
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Daftar destinasi tersimpan
+      tags:
+      - User Activity
+    post:
+      consumes:
+      - application/json
+      description: Menyimpan destinasi ke daftar pribadi. Pengelompokan folder khusus
+        tersedia mulai level Looker (>= 2). Memicu pembaruan level otomatis.
+      parameters:
+      - description: Data simpan destinasi
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/internal_handlers.SaveDestinationRequest'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Simpan destinasi (UC-06)
+      tags:
+      - User Activity
+  /saved-destinations/{destinationId}:
+    delete:
+      description: Menghapus destinasi dari daftar simpan pribadi
+      parameters:
+      - description: ID Destinasi
+        in: path
+        name: destinationId
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Hapus destinasi tersimpan
+      tags:
+      - User Activity
+  /trips:
+    get:
+      description: Menampilkan daftar perjalanan pengguna untuk tracking progres Guider
+        dan Traveler
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Riwayat perjalanan saya
+      tags:
+      - Trips
+  /trips/{id}/complete:
+    post:
+      consumes:
+      - application/json
+      description: Menyelesaikan perjalanan, menghitung jarak tempuh final, dan memperbarui
+        level pengguna otomatis (Guider/Traveler)
+      parameters:
+      - description: ID Perjalanan
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: Koordinat tiba
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/internal_handlers.CompleteTripRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Selesaikan perjalanan (UC-08 & UC-09)
+      tags:
+      - Trips
+  /trips/start:
+    post:
+      consumes:
+      - application/json
+      description: Memulai catatan perjalanan dengan estimasi jarak dan waktu tempuh
+      parameters:
+      - description: Koordinat awal & tujuan
+        in: body
+        name: body
+        required: true
+        schema:
+          $ref: '#/definitions/internal_handlers.StartTripRequest'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            $ref: '#/definitions/utils.APIResponse'
+      security:
+      - BearerAuth: []
+      summary: Mulai perjalanan menuju destinasi (UC-08)
+      tags:
+      - Trips
+securityDefinitions:
+  BearerAuth:
+    description: 'Masukkan JWT dengan format: Bearer <token>'
+    in: header
+    name: Authorization
+    type: apiKey
+swagger: "2.0"
